@@ -1,0 +1,38 @@
+@use '../../styles/mixins' as *;
+
+.section {
+  position: relative;
+  padding-block: var(--space-12);
+
+  @include md {
+    padding-block: var(--space-16);
+  }
+}
+
+.tight {
+  padding-block: var(--space-8);
+
+  @include md {
+    padding-block: var(--space-10);
+  }
+}
+
+.warm {
+  background: linear-gradient(180deg, rgba(255, 245, 230, 0.6) 0%, rgba(255, 251, 244, 1) 100%);
+}
+
+.sky {
+  background: linear-gradient(180deg, #eef7ff 0%, #fffbf4 100%);
+}
+
+.mint {
+  background: linear-gradient(180deg, #f0fdfa 0%, #fffbf4 100%);
+}
+
+.container {
+  @include container;
+}
+
+.narrow {
+  @include container(var(--container-narrow));
+}

@@ -1,0 +1,43 @@
+.content {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.lead {
+  font-size: 0.98rem;
+  color: var(--color-ink-secondary);
+  line-height: 1.65;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  padding: var(--space-4);
+  border-radius: var(--radius-md);
+  background: var(--color-teal-50);
+  border: 1.5px solid var(--color-teal-100);
+}
+
+.listItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  font-size: 0.92rem;
+  color: var(--color-ink);
+}
+
+.dotIcon {
+  color: var(--color-teal-600);
+  flex-shrink: 0;
+  margin-top: 0.2rem;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-end;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}

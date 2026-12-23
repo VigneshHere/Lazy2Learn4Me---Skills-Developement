@@ -1,0 +1,46 @@
+// =============================================================================
+// Fluid Typography Scale — Friendly Rounded Display + Crisp Tanglish Body
+// =============================================================================
+
+body {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 600;
+  line-height: 1.65;
+  color: var(--color-ink);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  line-height: 1.15;
+  letter-spacing: -0.015em;
+  color: var(--color-ink);
+  text-wrap: balance;
+}
+
+h1 {
+  font-size: clamp(2.2rem, 5vw, 3.65rem);
+}
+
+h2 {
+  font-size: clamp(1.7rem, 3.4vw, 2.55rem);
+}
+
+h3 {
+  font-size: clamp(1.22rem, 2.2vw, 1.55rem);
+}
+
+h4 {
+  font-size: 1.1rem;
+}
+
+p {
+  text-wrap: pretty;
+}

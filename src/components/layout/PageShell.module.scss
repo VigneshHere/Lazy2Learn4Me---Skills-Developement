@@ -1,0 +1,28 @@
+.shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.skipLink {
+  position: absolute;
+  left: -9999px;
+  top: var(--space-3);
+  z-index: 200;
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-teal-700);
+  color: #ffffff;
+  font-family: var(--font-display);
+  font-weight: 600;
+
+  &:focus {
+    left: var(--space-4);
+  }
+}
