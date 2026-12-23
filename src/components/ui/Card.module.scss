@@ -1,0 +1,55 @@
+@use '../../styles/mixins' as *;
+
+.card {
+  position: relative;
+  @include storybook-card(var(--radius-lg));
+  padding: var(--space-6);
+  transition: transform var(--duration-base) var(--ease-storybook),
+    box-shadow var(--duration-base) var(--ease-storybook),
+    border-color var(--duration-base) ease;
+}
+
+.interactive {
+  &:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-card-hover);
+  }
+}
+
+.paddedLg {
+  padding: var(--space-6);
+
+  @include md {
+    padding: var(--space-8);
+  }
+}
+
+.tone-coral {
+  background: linear-gradient(165deg, #ffffff 0%, var(--color-coral-50) 100%);
+  border-color: var(--color-coral-100);
+}
+
+.tone-sky {
+  background: linear-gradient(165deg, #ffffff 0%, var(--color-sky-50) 100%);
+  border-color: var(--color-sky-100);
+}
+
+.tone-amber {
+  background: linear-gradient(165deg, #ffffff 0%, var(--color-mango-50) 100%);
+  border-color: var(--color-mango-100);
+}
+
+.tone-violet {
+  background: linear-gradient(165deg, #ffffff 0%, var(--color-violet-50) 100%);
+  border-color: var(--color-violet-100);
+}
+
+.tone-teal {
+  background: linear-gradient(165deg, #ffffff 0%, var(--color-teal-50) 100%);
+  border-color: var(--color-teal-100);
+}
+
+.tone-emerald {
+  background: linear-gradient(165deg, #ffffff 0%, var(--color-emerald-50) 100%);
+  border-color: var(--color-emerald-100);
+}

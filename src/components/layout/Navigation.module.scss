@@ -1,0 +1,56 @@
+@use '../../styles/mixins' as *;
+
+.navList {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.navListMobile {
+  flex-direction: column;
+  align-items: stretch;
+  gap: var(--space-2);
+}
+
+.link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.45rem;
+  padding: 0.55rem 1rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: 0.96rem;
+  font-weight: 600;
+  white-space: nowrap;
+  color: var(--color-ink-secondary);
+  transition: background-color var(--duration-fast) ease, color var(--duration-fast) ease,
+    transform var(--duration-fast) var(--ease-bounce);
+  @include focus-ring;
+
+  &:hover {
+    background: var(--color-teal-50);
+    color: var(--color-teal-700);
+  }
+}
+
+.linkMobile {
+  padding: 0.85rem 1.1rem;
+  border-radius: var(--radius-md);
+  font-size: 1.05rem;
+}
+
+.active {
+  background: var(--color-teal-100);
+  color: var(--color-teal-800);
+}
+
+.badge {
+  padding: 0.14rem 0.5rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-mango-400);
+  color: #3f2200;
+  font-size: 0.68rem;
+  font-weight: 700;
+  line-height: 1.2;
+}

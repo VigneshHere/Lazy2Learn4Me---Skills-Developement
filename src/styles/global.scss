@@ -1,0 +1,21 @@
+@use 'tokens';
+@use 'reset';
+@use 'typography';
+@use 'animations';
+
+::selection {
+  background-color: var(--color-mango-200, #fde68a);
+  color: var(--color-ink);
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

@@ -1,0 +1,26 @@
+@use '../../styles/mixins' as *;
+
+.castGrid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-5);
+  align-items: stretch;
+
+  @include sm {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-4);
+  }
+
+  @include lg {
+    gap: var(--space-6);
+  }
+}
+
+.compactGrid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-3);
+
+  @include md {
+    gap: var(--space-4);
+  }
+}
