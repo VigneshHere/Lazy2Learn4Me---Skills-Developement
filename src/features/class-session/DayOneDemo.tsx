@@ -18,7 +18,36 @@ const mathQuestions = [
   {q:'A journey of 120 km takes 2 hours. Average speed?',opts:['40 km/h','50 km/h','60 km/h','80 km/h'],a:'60 km/h',why:'Speed = distance ÷ time = 120 ÷ 2 = 60 km/h.'},
 ];
 const timeline = ['Welcome & discover','Confidence & communication','Spoken English','Public speaking','Creative thinking','Digital skills','Maths & logical reasoning','Reflection & finish'];
-function sendReport(payload: object) {\n  const data = payload as { student: { name: string; grade: string; guardian: string; guardianEmail: string }; answers: Record<string,string>; mathsAndLogic: { question: string; selected: string; correct: string; correctAnswer: boolean }[]; score: string; submittedAt: string };\n  const bodyLines = [\n    'Lazy2Learn4Me Academy | Class 01 – Discover Your Skills',\n    'Submitted: ' + data.submittedAt,\n    'Student: ' + data.student.name + ' | Grade: ' + data.student.grade,\n    'Parent/Guardian: ' + (data.student.guardian || 'Not provided'),\n    'Parent email: ' + (data.student.guardianEmail || 'Not provided'),\n    '', 'ACTIVITY ANSWERS',\n    ...Object.entries(data.answers).map(([key,value]) => key.toUpperCase() + ': ' + value),\n    '', 'MATHS & LOGIC: ' + data.score,\n    ...data.mathsAndLogic.map((item,i) => (i+1) + '. ' + item.question + ' | Student: ' + item.selected + ' | Correct: ' + item.correct + ' | ' + (item.correctAnswer ? 'Correct' : 'Review')),\n    '', 'Please review and use these responses to plan the next lesson.'\n  ];\n  const compose = 'https://mail.google.com/mail/?view=cm&fs=1&to=lazy2learn4me%40gmail.com&su=' + encodeURIComponent('Lazy2Learn4Me | Class 01 student report - ' + data.student.name) + '&body=' + encodeURIComponent(bodyLines.join('\\n'));\n  window.location.assign(compose);\n}\nfunction saveReport(payload: object) {
+function sendReport(payload: object) {
+  const data = payload as {
+    student: { name: string; grade: string; guardian: string; guardianEmail: string };
+    answers: Record<string, string>;
+    mathsAndLogic: { question: string; selected: string; correct: string; correctAnswer: boolean }[];
+    score: string;
+    submittedAt: string;
+  };
+  const bodyLines = [
+    'Lazy2Learn4Me Academy | Class 01 – Discover Your Skills',
+    'Submitted: ' + data.submittedAt,
+    'Student: ' + data.student.name + ' | Grade: ' + data.student.grade,
+    'Parent/Guardian: ' + (data.student.guardian || 'Not provided'),
+    'Parent email: ' + (data.student.guardianEmail || 'Not provided'),
+    '',
+    'ACTIVITY ANSWERS',
+    ...Object.entries(data.answers).map(([key, value]) => key.toUpperCase() + ': ' + value),
+    '',
+    'MATHS & LOGIC: ' + data.score,
+    ...data.mathsAndLogic.map((item, i) => (i + 1) + '. ' + item.question + ' | Student: ' + item.selected + ' | Correct: ' + item.correct + ' | ' + (item.correctAnswer ? 'Correct' : 'Review')),
+    '',
+    'Please review and use these responses to plan the next lesson.',
+  ];
+  const compose =
+    'https://mail.google.com/mail/?view=cm&fs=1&to=lazy2learn4me%40gmail.com&su=' +
+    encodeURIComponent('Lazy2Learn4Me | Class 01 student report - ' + data.student.name) +
+    '&body=' + encodeURIComponent(bodyLines.join(String.fromCharCode(10)));
+  window.location.assign(compose);
+}
+function saveReport(payload: object) {
   const blob = new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
   const url = URL.createObjectURL(blob);
   const a = document.createElement('a'); a.href=url; a.download='Lazy2Learn4Me-Class01-Report.json'; a.click(); URL.revokeObjectURL(url);
