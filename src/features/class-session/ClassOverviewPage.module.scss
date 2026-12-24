@@ -198,3 +198,18 @@
   gap: var(--space-4);
   padding-block: var(--space-16);
 }
+
+.dayTwoWrap {
+  width: 100%;
+  min-height: 100vh;
+  background: #fffaf1;
+
+  iframe {
+    display: block;
+    width: 100%;
+    height: 100vh;
+    min-height: 900px;
+    border: 0;
+    background: #fffaf1;
+  }
+}

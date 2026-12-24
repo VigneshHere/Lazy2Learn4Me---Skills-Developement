@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';
-import { Menu, Rocket, Sparkles, X } from 'lucide-react';
+import { Menu, Rocket, X } from 'lucide-react';
 import { useScrollPosition } from '../../hooks/useScrollPosition';
 import { cx } from '../../lib/cx';
 import { Button } from '../ui/Button';
@@ -32,9 +32,12 @@ export function Header() {
       <header className={cx(styles.header, isScrolled && styles.scrolled)}>
         <div className={styles.inner}>
           <Link to="/" className={styles.brand} aria-label="Lazy2Learn4Me Academy Home">
-            <span className={styles.logoMark} aria-hidden="true">
-              <Sparkles size={22} />
-            </span>
+            <img
+              className={styles.brandLogo}
+              src={`${import.meta.env.BASE_URL}assets/lazy2learn4me-logo.webp`}
+              alt=""
+              aria-hidden="true"
+            />
             <span className={styles.brandText}>
               <span className={styles.brandName}>Lazy2Learn4Me</span>
               <span className={styles.brandSub}>Academy</span>
@@ -97,14 +100,14 @@ export function Header() {
 
               <div className={styles.drawerFooter}>
                 <Button
-                  to="/skill-training/class-01"
+                  to="/skill-training"
                   variant="amber"
                   fullWidth
                   onClick={() => setDrawerOpen(false)}
                 >
-                  Open Class 01
+                  View All Class Plans
                 </Button>
-                <p className={styles.drawerNote}>Phase 1 Preview · Free & Student-Friendly</p>
+                <p className={styles.drawerNote}>Class 01 and Class 02 are open</p>
               </div>
             </motion.aside>
           </>

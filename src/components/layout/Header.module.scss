@@ -37,16 +37,15 @@
   border-radius: var(--radius-md);
 }
 
-.logoMark {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  border-radius: 15px;
-  background: linear-gradient(145deg, #14b8a6 0%, #0d9488 100%);
-  color: #fde047;
-  box-shadow: 0 4px 0 #0f5e58, 0 8px 18px -6px rgba(13, 148, 136, 0.45);
+.brandLogo {
+  display: block;
+  width: 54px;
+  height: 54px;
+  object-fit: contain;
+  border-radius: 12px;
   flex-shrink: 0;
+  background: #ffffff;
+  box-shadow: 0 4px 12px rgba(23, 50, 77, 0.1);
 }
 
 .brandText {

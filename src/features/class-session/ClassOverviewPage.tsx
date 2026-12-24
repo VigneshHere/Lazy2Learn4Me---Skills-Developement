@@ -23,11 +23,12 @@ export function ClassOverviewPage() {
   if (academyClass.slug === 'class-01') return <DayOneDemo />;
   if (academyClass.slug === 'class-02') {
     return (
-      <div className={styles.notFoundWrap}>
-        <Sparkles />
-        <h1>Class 02 - Strong Foundations</h1>
-        <p>Maths foundations, English reading and digital basics through practical challenges.</p>
-        <a href={`${import.meta.env.BASE_URL}class-02.html`}>Start Day 2 activities</a>
+      <div className={styles.dayTwoWrap}>
+        <iframe
+          title="Lazy2Learn4Me Class 02 – Strong Foundations"
+          src={`${import.meta.env.BASE_URL}class-02.html`}
+          loading="lazy"
+        />
       </div>
     );
   }

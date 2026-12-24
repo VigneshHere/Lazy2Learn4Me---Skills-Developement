@@ -1,4 +1,5 @@
 import { motion } from 'motion/react';
+import { Link } from 'react-router-dom';
 import {
   ArrowRight,
   BookOpen,
@@ -44,12 +45,16 @@ export function HeroSection() {
 
           <div className={styles.ctaGroup}>
             <Button to="/skill-training" size="lg">
-              Start Skill Training
+              View All Class Plans
               <ArrowRight size={19} aria-hidden="true" />
             </Button>
             <Button to="/skill-training/class-01" variant="secondary" size="lg">
               <Compass size={19} aria-hidden="true" />
-              Preview Class 01
+              Start Class 01
+            </Button>
+            <Button to="/skill-training/class-02" variant="secondary" size="lg">
+              <BookOpen size={18} aria-hidden="true" />
+              Open Class 02
             </Button>
           </div>
 
@@ -92,27 +97,19 @@ export function HeroSection() {
               </span>
             </div>
 
-            <div className={styles.castPreview} aria-label="Temporary character placeholders">
+            <div className={styles.castPreview} aria-label="Alya, Lazy Sir and Rayan, the original Lazy2Learn4Me characters">
               <div className={cx(styles.miniChar, styles.miniAlya)}>
-                <div className={cx(styles.miniOrb, styles.orbAlya)} aria-hidden="true">
-                  AL
-                </div>
+                <img className={styles.characterImage} src={`${import.meta.env.BASE_URL}assets/alya.webp`} alt="Alya, curious student guide" />
                 <span className={styles.miniName}>Alya</span>
                 <span className={styles.miniRole}>Curious</span>
               </div>
-
               <div className={cx(styles.miniChar, styles.miniLazy)}>
-                <div className={cx(styles.miniOrb, styles.orbLazy)} aria-hidden="true">
-                  LS
-                </div>
+                <img className={styles.characterImage} src={`${import.meta.env.BASE_URL}assets/lazy-sir.webp`} alt="Lazy Sir, learning mentor" />
                 <span className={styles.miniName}>Lazy Sir</span>
                 <span className={styles.miniRole}>Mentor</span>
               </div>
-
               <div className={cx(styles.miniChar, styles.miniRayan)}>
-                <div className={cx(styles.miniOrb, styles.orbRayan)} aria-hidden="true">
-                  RY
-                </div>
+                <img className={styles.characterImage} src={`${import.meta.env.BASE_URL}assets/rayan.webp`} alt="Rayan, curious student guide" />
                 <span className={styles.miniName}>Rayan</span>
                 <span className={styles.miniRole}>Inquisitive</span>
               </div>
@@ -130,8 +127,8 @@ export function HeroSection() {
             </div>
 
             <div className={styles.stageFooter}>
-              <span>Official character art coming soon</span>
-              <span>Class 01 Open</span>
+              <span>Meet your learning team</span>
+              <Link to="/skill-training">2 class days available →</Link>
             </div>
           </div>
         </motion.div>
