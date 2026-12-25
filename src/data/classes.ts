@@ -74,8 +74,8 @@ export const ACADEMY_CLASSES: readonly AcademyClass[] = [
     id: 'class-03',
     numberLabel: 'Class 03',
     slug: 'class-03',
-    title: 'Think Like a Creator',
-    displayTitle: 'Class 03 – Think Like a Creator',
+    title: 'AI Explorer Lab',
+    displayTitle: 'Class 03 – AI Explorer Lab',
     subtitleTanglish: 'Creative ideas & safe digital tools-oda mini projects create pannalam!',
     descriptionTanglish:
       'Problem-solving mindset-um digital creativity-um combine panni, smart student habits build pannum upcoming class.',

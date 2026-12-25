@@ -40,8 +40,8 @@ export function SkillTrainingPage() {
             <Badge tone="teal">Skill Training Dashboard</Badge>
             <h1>Unga Skill Training Map</h1>
             <p className={styles.subtitle}>
-              Day 1-la unga existing strengths-ai discover pannalam. Day 2-la Maths foundations,
-              English reading & digital basics-ai practical challenges moolama build pannalam.
+              Day 1-la strengths discover pannalam. Day 2-la foundational skills practice pannalam.
+              Day 3-la ChatGPT-ai smart-aa use panna, prompts create panna and AI answers verify panna kathukkalam.
               Open-a irukkura class-ai select panni continue pannunga!
             </p>
           </motion.div>
