@@ -4,13 +4,67 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Lazy2Learn4Me | Class 02 - Strong Foundations</title>
 <style>
-:root{--navy:#17324d;--teal:#0b8178;--cream:#fffaf1;--ink:#26384a;--muted:#687789;--line:#e6eae5;--mint:#eaf6f2;--gold:#fff3d7}
+:root{--navy:#244338;--teal:#1E5948;--cream:#F4EBDD;--ink:#344C3E;--muted:#6C7769;--line:#E1D7C6;--mint:#E4EEE3;--gold:#FFF0CD;--coral:#C96D54}
 *{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif}.wrap{max-width:900px;margin:auto;padding:0 18px 32px}.top{height:72px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #e9e3d9}.brand{display:flex;align-items:center;gap:10px;color:var(--navy);font-weight:900;font-size:18px}.brand-logo{width:62px;height:62px;object-fit:contain;background:#fff;border-radius:10px}.brand small{display:block;color:var(--teal);font-size:9px;letter-spacing:3px}.pill{background:#fff0cf;color:#78521a;padding:9px 13px;border-radius:22px;font-size:10px;font-weight:900;letter-spacing:1px}.hero{display:grid;grid-template-columns:1fr 240px;gap:22px;align-items:center;padding:28px 0}.eyebrow{color:var(--teal);font-size:10px;font-weight:900;letter-spacing:1.6px}.hero h1,.card h1,.finish h1{font-size:clamp(30px,5vw,48px);line-height:1.07;color:var(--navy);margin:12px 0}.hero h1 em{font-style:normal;color:var(--teal)}.hero p,.lead{color:var(--muted);font-size:15px;line-height:1.7}.art{height:190px;display:grid;place-items:center;border-radius:26px;background:radial-gradient(#b6d9cf 1px,transparent 1px),#e1f1eb;background-size:16px 16px;position:relative}.book{background:white;border:3px solid var(--navy);border-radius:16px;padding:20px 28px;font-size:22px;font-weight:900;line-height:1.2;text-align:center;transform:rotate(-5deg);box-shadow:8px 9px 0 var(--navy)}.book b{color:var(--teal)}.cast{display:flex;align-items:flex-end;justify-content:center;gap:2px;padding:8px 8px 0;overflow:hidden}.cast img{height:172px;max-width:33%;width:auto;object-fit:contain;object-position:bottom;filter:drop-shadow(0 5px 5px #17324d22)}.card{background:#fff;border:1px solid var(--line);border-radius:22px;padding:clamp(20px,4vw,34px);box-shadow:0 12px 32px #2638490b;margin:16px 0}.card h1{font-size:clamp(28px,4vw,42px)}.field{display:flex;flex-direction:column;gap:8px;margin:14px 0}.field label{font-size:12px;font-weight:900;color:#526579}.field input,.field textarea,.field select,.entry input,.solution input{width:100%;border:1px solid #dfe5e6;border-radius:11px;padding:12px 13px;font:14px Arial;color:var(--ink);background:white}.field textarea{resize:vertical;line-height:1.6}.btn{border:0;border-radius:11px;padding:11px 16px;min-height:42px;font-size:12px;font-weight:900;cursor:pointer}.primary{background:var(--teal);color:#fff;box-shadow:0 4px 0 #075d58}.secondary{background:#edf3f2;color:#305b58}.primary:disabled{opacity:.4;cursor:not-allowed}.progress{max-width:800px;margin:25px auto 18px}.progressline{display:flex;justify-content:space-between;font-size:10px;font-weight:900;color:#718093;letter-spacing:1px}.track{height:8px;background:#e7e9e4;border-radius:20px;margin:9px 0 13px;overflow:hidden}.track span{display:block;height:100%;background:linear-gradient(90deg,var(--teal),#5db9a8);width:0;transition:width .2s}.dots{display:flex;justify-content:space-between}.dots span{background:#e8e9e5;color:#8a95a0;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:10px;font-weight:900}.dots span.on{background:var(--teal);color:white}.mentor,.tip,.warning,.safe{padding:14px 16px;border-radius:13px;margin:15px 0;font-size:13px;line-height:1.6}.mentor{background:var(--gold);color:#72531e}.tip{background:var(--mint);color:#28645e}.warning{background:#fff3db;color:#79541e}.safe{background:#fff3e9;color:#805523}.tiles{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:18px 0}.tiles div{background:#f5f8f6;border-radius:13px;padding:12px;display:flex;flex-direction:column;gap:6px}.tiles b{font-size:12px;color:var(--navy)}.tiles small{font-size:10px;line-height:1.4;color:var(--muted)}.choices{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}.choices button{background:white;border:1px solid #dfe6e3;color:#44566a;border-radius:9px;padding:9px 11px;font-size:12px;font-weight:800;text-align:left;cursor:pointer}.choices button.selected{border-color:var(--teal);background:#e7f5f0;color:#086c65}.passage{background:#fff8eb;border:1px solid #f1e5cc;border-radius:15px;padding:17px 19px;margin:16px 0}.passage b{font-size:17px;color:var(--navy)}.passage p{font-size:14px;line-height:1.8;color:#4f5e70}.question{border:1px solid #e8ece8;border-radius:13px;padding:14px;margin:11px 0}.question>b{font-size:13px;line-height:1.5;color:var(--navy)}.why{font-size:12px;background:#e8f7ef;color:#087b54;padding:9px 11px;border-radius:9px;line-height:1.5;margin-top:9px}.why.bad{background:#fff6df;color:#725c30}.math{border:1px solid #e5ebe7;border-radius:15px;padding:16px;margin:13px 0}.mathhead{font-size:11px;font-weight:900;color:#526579}.mathhead strong{color:var(--teal);margin-right:8px}.math h3{font-size:16px;line-height:1.5;color:var(--navy)}.entry{display:flex;gap:8px;align-items:center}.entry input{max-width:240px}.small{background:var(--teal);color:white;border:0;border-radius:9px;padding:10px 12px;font-weight:900;font-size:11px;cursor:pointer}.small:disabled{opacity:.4;cursor:not-allowed}.solution{background:#eef8f4;border:1px solid #dbeee6;padding:13px;border-radius:11px;margin-top:12px;font-size:12px;line-height:1.6;color:#42645b}.solution input{margin-top:7px;max-width:320px}.glossary{display:grid;grid-template-columns:repeat(2,1fr);gap:9px;margin:15px 0}.glossary div{background:#f2f8fd;border:1px solid #e0edf7;border-radius:12px;padding:13px}.glossary b{display:block;color:#145b85;font-size:12px;margin-bottom:5px}.glossary span{font-size:11px;line-height:1.5;color:#5c7183}.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;margin:16px 0}.nav small{font-size:10px;color:#8993a1}.finish{max-width:660px;margin:7vh auto;text-align:center}.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:18px 0}.stats div{background:var(--mint);border-radius:13px;padding:14px;display:flex;flex-direction:column;gap:5px}.stats b{font-size:25px;color:var(--teal)}.stats small{font-size:10px;color:#638175;font-weight:800}.foot{max-width:900px;border-top:1px solid #e9e3d9;padding:18px 0 0;margin:28px auto 0;display:flex;justify-content:space-between;color:#919a9e;font-size:9px;font-weight:900;letter-spacing:1px}.hidden{display:none!important}
 @media(max-width:700px){.hero{grid-template-columns:1fr}.art{height:160px}.tiles{grid-template-columns:repeat(2,1fr)}.entry{flex-direction:column;align-items:stretch}.entry input{max-width:none}.small{width:100%}.glossary{grid-template-columns:1fr}.nav small{display:none}.nav .btn{flex:1}.stats div{padding:10px 4px}.stats b{font-size:20px}.wrap{padding:0 13px 25px}}
 .top-actions{display:flex;align-items:center;gap:8px}.sound-button{border:1px solid #d8c9ad;cursor:pointer;font:inherit}.card{background:#FFFCF5}.field input,.field textarea,.field select,.entry input,.solution input{background:#FFFCF5}.passage{background:#FFF7E8}.tiles div{background:#F0F4EA}.mentor{background:#FFF0CD}.safe{background:#F9EEE8}.tip{background:#E4EEE3}
 @media(min-width:701px) and (max-width:1023px){.wrap{max-width:820px;padding-inline:22px}.hero{grid-template-columns:minmax(0,1fr) 220px;gap:16px}.art{height:180px}.tiles{grid-template-columns:repeat(2,minmax(0,1fr))}.card{padding:24px}.glossary{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:700px){.top{min-height:70px;height:auto;padding:8px 0;gap:7px;flex-wrap:wrap}.brand-logo{width:48px;height:48px}.brand{font-size:16px}.top-actions{margin-left:auto;flex-wrap:wrap;justify-content:flex-end}.pill{font-size:9px;padding:8px 10px}.hero{grid-template-columns:1fr;gap:12px;padding:20px 0}.hero h1{font-size:clamp(28px,8vw,38px)}.art{height:160px}.cast img{height:145px;max-width:31%}.card{padding:18px 15px;border-radius:18px}.field input,.field textarea,.field select,.entry input,.solution input{font-size:16px;min-height:44px}.choices button{min-height:44px;flex:1 1 calc(50% - 8px)}.question{padding:12px}.question>b{font-size:14px}.math{padding:13px}.math h3{font-size:15px}.entry{align-items:stretch}.entry input{max-width:none}.small{min-height:44px}.nav{position:sticky;bottom:0;background:rgba(244,235,221,.96);padding:10px 0;z-index:5}.foot{gap:8px;flex-wrap:wrap;line-height:1.5}.finish{margin:2vh auto}.stats{grid-template-columns:repeat(3,minmax(0,1fr))}.stats small{font-size:9px}}
 @media(max-width:380px){.top-actions{width:100%;justify-content:space-between}.top-actions .pill{flex:1;text-align:center}.tiles{grid-template-columns:1fr 1fr}.stats b{font-size:18px}}
+
+.card{background:#FFFCF5}
+.field input,.field textarea,.field select,.entry input,.solution input{background:#FFFCF5}
+.choices button{background:#FFFCF5}
+.passage{background:#FFF7E8}
+.tiles div{background:#F0F4EA}
+.mentor{background:#FFF0CD}
+.safe{background:#F9EEE8}
+.tip{background:#E4EEE3}
+.glossary div{background:#F0F4EA;border-color:#DCE5D4}
+.glossary b{color:#4B7146}
+.glossary span{color:#586B5B}
+.top-actions{display:flex;align-items:center;gap:8px}
+.sound-button{border:1px solid #D8C9AD;cursor:pointer;font:inherit}
+@media(min-width:701px) and (max-width:1023px){
+ .wrap{max-width:820px;padding-inline:22px}
+ .hero{grid-template-columns:minmax(0,1fr) 220px;gap:16px}
+ .art{height:180px}
+ .tiles{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .card{padding:24px}
+}
+@media(max-width:700px){
+ .top{min-height:70px;height:auto;padding:8px 0;gap:7px;flex-wrap:wrap}
+ .brand-logo{width:48px;height:48px}
+ .brand{font-size:16px}
+ .top-actions{margin-left:auto;flex-wrap:wrap;justify-content:flex-end}
+ .pill{font-size:9px;padding:8px 10px}
+ .hero{grid-template-columns:1fr;gap:12px;padding:20px 0}
+ .hero h1{font-size:clamp(28px,8vw,38px)}
+ .art{height:160px}
+ .cast img{height:145px;max-width:31%}
+ .card{padding:18px 15px;border-radius:18px}
+ .field input,.field textarea,.field select,.entry input,.solution input{font-size:16px;min-height:44px}
+ .choices button{min-height:44px;flex:1 1 calc(50% - 8px)}
+ .question{padding:12px}
+ .question>b{font-size:14px}
+ .math{padding:13px}
+ .math h3{font-size:15px}
+ .entry{align-items:stretch}
+ .entry input{max-width:none}
+ .small{min-height:44px}
+ .nav{position:sticky;bottom:0;background:rgba(244,235,221,.96);padding:10px 0;z-index:5}
+ .foot{gap:8px;flex-wrap:wrap;line-height:1.5}
+ .finish{margin:2vh auto}
+ .stats{grid-template-columns:repeat(3,minmax(0,1fr))}
+ .stats small{font-size:9px}
+}
+@media(max-width:380px){
+ .top-actions{width:100%;justify-content:space-between}
+ .top-actions .pill{flex:1;text-align:center}
+ .tiles{grid-template-columns:1fr 1fr}
+ .stats b{font-size:18px}
+}
+
 </style>
 </head>
 <body>
@@ -44,7 +98,60 @@ function esc(s){return String(s||'').replace(/[&<>"']/g,function(c){return {'&':
 function mathNorm(s){return String(s||'').replace(/[₹,\s]/g,'').toLowerCase();}
 function report(){return {programme:'Lazy2Learn4Me Academy',class:'Class 02 - Strong Foundations',submittedAt:new Date().toISOString(),student,publicSpeaking:{topic:speakingPrompt,notes:speakingNotes,spokenAloud:spoke},reading:{feeling:readFeeling,answers:reading,independentCorrect:readingQs.filter(q=>reading[q.id]===q.a).length+'/4'},maths:{firstAttempts:first,supportUsed:support,retries,firstAttemptCorrect:mathQs.filter(q=>mathNorm(first[q.id])===q.a).length+'/5'},digital:{answers:digital,correct:digitalQs.filter(q=>digital[q.id]===q.a).length+'/3',typing},creative,reflection,goal,note:'Learning record only, not a formal grade. Maths first attempts are separate from supported retries.'};}
 function saveReport(){const data=JSON.stringify(report(),null,2),blob=new Blob([data],{type:'application/json'}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download='Lazy2Learn4Me-Day02-Teacher-Report.json';a.click();URL.revokeObjectURL(url);}
-function sendEmail(){const r=report(),lines=['Lazy2Learn4Me Academy | Day 02 report','Student: '+(student||'Grade 6 learner'),'Submitted: '+r.submittedAt,'','PUBLIC SPEAKING',speakingPrompt,speakingNotes,'','READING',...readingQs.map(q=>q.q+' | '+(reading[q.id]||'Not answered')+' | Correct: '+q.a),'','MATHS FIRST ATTEMPTS',...mathQs.map(q=>q.q+' | First: '+(first[q.id]||'Not entered')+' | Help: '+(support[q.id]||'Not recorded')+' | Retry: '+(retries[q.id]||'Not entered')),'','DIGITAL',...digitalQs.map(q=>q.q+' | '+(digital[q.id]||'Not answered')),'Typing: '+typing,'','CREATIVE',creative,'','REFLECTION',reflection,goal,'','This report is a learning record, not a formal grade. The sender must review and press Send.'];location.href='https://mail.google.com/mail/?view=cm&fs=1&to=lazy2learn4me%40gmail.com&su='+encodeURIComponent('Lazy2Learn4Me | Day 02 report - '+(student||'Grade 6 learner'))+'&body='+encodeURIComponent(lines.join('\n'));}
+const TEACHER_WHATSAPP_NUMBER = '';
+function shareWhatsApp(){
+ const r=report();
+ const lines=[
+  'Lazy2Learn4Me Academy | Day 02 report',
+  'Student: '+(student||'Grade 6 learner'),
+  'Submitted: '+r.submittedAt,
+  '',
+  'PUBLIC SPEAKING: '+speakingPrompt,
+  'Reading answered: '+readingQs.filter(q=>!!reading[q.id]).length+'/4',
+  'Maths first attempts saved: '+mathQs.filter(q=>String(first[q.id]||'').trim()).length+'/5',
+  ...mathQs.map(q=>q.title+' | First: '+(first[q.id]||'Not entered')+' | Help: '+(support[q.id]||'Not recorded')+' | Retry: '+(retries[q.id]||'Not entered')),
+  'Digital questions answered: '+digitalQs.filter(q=>!!digital[q.id]).length+'/3',
+  'Creative response: '+(creative||'Not entered'),
+  'Reflection: '+(reflection||'Not entered'),
+  'Next goal: '+(goal||'Not entered'),
+  '',
+  'This is a learning record, not a formal grade. Maths first attempts are separate from teacher-supported retries.'
+ ];
+ const message=lines.join(String.fromCharCode(10)).slice(0,5000);
+ const url=TEACHER_WHATSAPP_NUMBER?'https://wa.me/'+TEACHER_WHATSAPP_NUMBER+'?text='+encodeURIComponent(message):'https://wa.me/?text='+encodeURIComponent(message);
+ window.open(url,'_blank','noopener,noreferrer');
+}
+function printReport(){
+ const safeText=JSON.stringify(report(),null,2).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+ const w=window.open('','_blank');
+ if(!w){alert('Please allow pop-ups to print or save this report as PDF.');return;}
+ w.document.open();
+ w.document.write('<!doctype html><html><head><meta charset="utf-8"><title>Lazy2Learn4Me Day 2 Report</title><style>body{font:14px Arial,sans-serif;color:#244338;padding:28px;max-width:850px;margin:auto}h1{color:#1E5948}p{line-height:1.5;color:#526457}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#F7F0E4;padding:18px;border-radius:12px;font:12px/1.6 ui-monospace,monospace}button{padding:10px 16px;background:#1E5948;color:white;border:0;border-radius:8px;font-weight:bold}@media print{button{display:none}body{padding:0}}</style></head><body><h1>Lazy2Learn4Me Academy</h1><h2>Day 02 · Strong Foundations</h2><p>Teacher report. Choose Print → Save as PDF in your browser.</p><pre>'+safeText+'</pre><button onclick="window.print()">Print / Save as PDF</button></body></html>');
+ w.document.close();
+}
+const SOUND_KEY='lazy2learn4me-sounds-enabled';
+let soundContext=null;
+function isSoundOn(){try{return localStorage.getItem(SOUND_KEY)!=='false';}catch(e){return true;}}
+function updateSoundToggle(){const button=document.getElementById('soundToggle');if(!button)return;const enabled=isSoundOn();button.textContent=enabled?'🔊 Sound On':'🔇 Sound Off';button.setAttribute('aria-pressed',String(enabled));}
+function playSound(cue){
+ if(!isSoundOn())return;
+ try{
+  const C=window.AudioContext;if(!C)return;
+  soundContext=soundContext||new C();
+  if(soundContext.state==='suspended')soundContext.resume();
+  const patterns={correct:[660,880],wrong:[260,210],hint:[740,988],tap:[520],complete:[523,659,784],unlock:[587,740,880]};
+  const notes=patterns[cue]||patterns.tap,now=soundContext.currentTime;
+  notes.forEach((hz,i)=>{const o=soundContext.createOscillator(),g=soundContext.createGain(),start=now+i*.12,duration=cue==='tap'?.05:.16;o.type=cue==='wrong'?'triangle':'sine';o.frequency.setValueAtTime(hz,start);g.gain.setValueAtTime(.0001,start);g.gain.exponentialRampToValueAtTime(.07,start+.012);g.gain.exponentialRampToValueAtTime(.0001,start+duration);o.connect(g);g.connect(soundContext.destination);o.start(start);o.stop(start+duration+.02);});
+ }catch(e){/* Sound never blocks learning tasks. */}
+}
+function markCompleted(){try{const key='lazy2learn4me-completed-classes',ids=JSON.parse(localStorage.getItem(key)||'[]');if(!ids.includes('class-02'))ids.push('class-02');localStorage.setItem(key,JSON.stringify(ids));}catch(e){}}
+document.addEventListener('DOMContentLoaded',()=>{
+ updateSoundToggle();
+ const button=document.getElementById('soundToggle');
+ if(button)button.addEventListener('click',()=>{try{localStorage.setItem(SOUND_KEY,String(!isSoundOn()));}catch(e){}updateSoundToggle();if(isSoundOn())playSound('hint');});
+ window.addEventListener('storage',updateSoundToggle);
+});
+
 function progress(){return '<div class="progress"><div class="progressline"><span>YOUR DAY 2 JOURNEY</span><b>'+(step+1)+' OF 7</b></div><div class="track"><span style="width:'+((step+1)/7*100)+'%"></span></div><div class="dots">'+['1','2','3','4','5','6','7'].map((n,i)=>'<span class="'+(i<=step?'on':'')+'">'+n+'</span>').join('')+'</div></div>';}
 function nav(){return '<div class="nav"><button class="btn secondary" data-action="back" '+(step===0?'disabled':'')+'>← Back</button><small>Take your time. Learning is not a race.</small>'+(step<6?'<button class="btn primary" data-action="next">Continue →</button>':'')+'</div>';}
 function choiceList(q,selected,type){return '<div class="choices">'+q.opts.map((o,i)=>'<button class="'+(selected===o?'selected':'')+'" data-action="choice" data-kind="'+type+'" data-qid="'+q.id+'" data-index="'+i+'">'+esc(o)+'</button>').join('')+'</div>';}
@@ -82,18 +189,19 @@ app.querySelectorAll('[data-action]').forEach(btn=>{
  btn.addEventListener('click',()=>{
   const action=btn.dataset.action,id=btn.dataset.id;
   if(action==='start'){student=(app.querySelector('#student')||{}).value||'';step=0;render();}
-  else if(action==='next'){step=Math.min(6,step+1);render();window.scrollTo(0,0);}
-  else if(action==='back'){step=Math.max(0,step-1);render();window.scrollTo(0,0);}
+  else if(action==='next'){playSound('tap');step=Math.min(6,step+1);render();window.scrollTo(0,0);}
+  else if(action==='back'){playSound('tap');step=Math.max(0,step-1);render();window.scrollTo(0,0);}
   else if(action==='topic'){speakingPrompt=prompts[Number(btn.dataset.index)];render();}
   else if(action==='feeling'){readFeeling=['I could read it comfortably','I needed help with some words','I found many words difficult'][Number(btn.dataset.index)];render();}
   else if(action==='choice'){const list=btn.dataset.kind==='reading'?readingQs:digitalQs;const q=list.find(x=>x.id===btn.dataset.qid);if(q){if(btn.dataset.kind==='reading'){reading[q.id]=q.opts[Number(btn.dataset.index)];readingChecked=false;}else{digital[q.id]=q.opts[Number(btn.dataset.index)];digitalChecked=false;}render();}}
-  else if(action==='check-reading'){readingChecked=!readingChecked;render();}
-  else if(action==='check-digital'){digitalChecked=!digitalChecked;render();}
+  else if(action==='check-reading'){readingChecked=!readingChecked;playSound('hint');render();}
+  else if(action==='check-digital'){digitalChecked=!digitalChecked;playSound('hint');render();}
   else if(action==='lock-math'){const field=app.querySelector('#first-'+id);if(field&&field.value.trim()){first[id]=field.value.trim();locked[id]=true;render();}}
-  else if(action==='solution'){solutions[id]=!solutions[id];render();}
+  else if(action==='solution'){solutions[id]=!solutions[id];playSound('hint');render();}
   else if(action==='finish'){reflection=(app.querySelector('#reflection')||{}).value||'';goal=(app.querySelector('#goal')||{}).value||'';finish();}
   else if(action==='download'){saveReport();}
-  else if(action==='email'){sendEmail();}
+  else if(action==='whatsapp'){shareWhatsApp();}
+  else if(action==='print'){printReport();}
   else if(action==='review'){step=6;render();}
  });
 });
@@ -109,8 +217,9 @@ app.querySelectorAll('[id^="first-"]').forEach(el=>el.addEventListener('input',(
 }
 function finish(){
 const app=document.getElementById('app');
+markCompleted();playSound('complete');
 const mathCount=mathQs.filter(q=>String(first[q.id]||'').trim()).length,readCount=readingQs.filter(q=>!!reading[q.id]).length,digitalCount=digitalQs.filter(q=>!!digital[q.id]).length;
-app.innerHTML='<section class="card finish"><div style="font-size:48px">🌱</div><div class="eyebrow">DAY 2 COMPLETE</div><h1>Good effort'+(student?', '+esc(student.split(' ')[0]):'')+'!</h1><p class="lead">Today was about trying independently, learning from examples and discovering your next step.</p><div class="stats"><div><b>'+mathCount+'/5</b><small>Maths first attempts saved</small></div><div><b>'+readCount+'/4</b><small>Reading questions answered</small></div><div><b>'+digitalCount+'/3</b><small>Digital questions answered</small></div></div><p class="lead">These numbers show activities attempted, not a final grade. Your teacher will review your first attempts and the support you used.</p><button class="btn primary" data-action="download">⬇ Download teacher report</button> <button class="btn secondary" data-action="email">Prepare email report</button><p class="lead">🔒 Answers stay in this browser session until downloaded or emailed. Email opens a Gmail draft; review and press Send there.</p><button class="btn secondary" data-action="review">Review reflection</button></section>';
+app.innerHTML='<section class="card finish"><div style="font-size:48px">🌱</div><div class="eyebrow">DAY 2 COMPLETE</div><h1>Good effort'+(student?', '+esc(student.split(' ')[0]):'')+'!</h1><p class="lead">Today was about trying independently, learning from examples and discovering your next step.</p><div class="stats"><div><b>'+mathCount+'/5</b><small>Maths first attempts saved</small></div><div><b>'+readCount+'/4</b><small>Reading questions answered</small></div><div><b>'+digitalCount+'/3</b><small>Digital questions answered</small></div></div><p class="lead">These numbers show activities attempted, not a final grade. Your teacher will review your first attempts and the support you used.</p><button class="btn primary" data-action="whatsapp">Share via WhatsApp</button> <button class="btn secondary" data-action="print">Print / Save PDF</button> <button class="btn secondary" onclick="saveReport()">Download JSON</button><p class="lead">🔒 WhatsApp opens a prepared message. Review and tap Send. PDF opens the browser print dialog. JSON is the data backup.</p><button class="btn secondary" data-action="review">Review reflection</button></section>';
 bind();window.scrollTo({top:0,behavior:'smooth'});
 }
 function go(delta){step=Math.max(0,Math.min(6,step+delta));render();window.scrollTo({top:0,behavior:'smooth'});}
