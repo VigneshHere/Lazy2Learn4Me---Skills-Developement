@@ -6,7 +6,7 @@ import { StudentEntryCard } from '../student-profile/StudentEntryCard';
 import styles from './ClassSpotlightSection.module.scss';
 
 export function ClassSpotlightSection() {
-  const activeClasses = ACADEMY_CLASSES.filter((academyClass) => academyClass.status === 'available').sort((a, b) => Number(b.numberLabel.replace(/\\D/g, '')) - Number(a.numberLabel.replace(/\\D/g, '')));
+  const activeClasses = ACADEMY_CLASSES.filter((academyClass) => academyClass.status === 'available').sort((a, b) => Number(b.numberLabel.replace(/\D/g, '')) - Number(a.numberLabel.replace(/\D/g, '')));
   const featuredClass = activeClasses[0];
 
   return (

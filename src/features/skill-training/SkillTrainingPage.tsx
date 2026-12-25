@@ -21,7 +21,7 @@ export function SkillTrainingPage() {
     const target = document.getElementById('skills');
     if (target) window.setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80);
   }, [location.hash]);
-  const activeClasses = ACADEMY_CLASSES.filter((item) => item.status === 'available').sort((a, b) => Number(b.numberLabel.replace(/\\D/g, '')) - Number(a.numberLabel.replace(/\\D/g, '')));
+  const activeClasses = ACADEMY_CLASSES.filter((item) => item.status === 'available').sort((a, b) => Number(b.numberLabel.replace(/\D/g, '')) - Number(a.numberLabel.replace(/\D/g, '')));
   const featuredClass = activeClasses[0];
   const futureClasses = ACADEMY_CLASSES.filter((item) => item.status === 'coming-soon');
 
