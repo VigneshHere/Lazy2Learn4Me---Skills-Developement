@@ -186,7 +186,7 @@ function qCard(key,who,kind,prop,title,text,line,options,correct,why,hint){
  const selected=state.answers[key],has=selected!==undefined,first=state.first[key];
  return '<section class="qcard '+(has?(selected===correct?'scene-react':'scene-try'):'')+'">'+scene(who,kind,prop,{title:title,text:text,line:line})+
  '<div class="choice-list">'+options.map((opt,i)=>'<button type="button" class="choice '+(selected===i?'selected ':'')+(has&&i===correct?'correct':'')+(has&&selected===i&&selected!==correct?'incorrect':'')+'" data-choice="'+key+'" data-value="'+i+'"><span class="letter">'+String.fromCharCode(65+i)+'</span>'+opt+'</button>').join('')+'</div>'+
- (has?'<div class="feedback show '+(selected===correct?'good':'try')+'">'+(selected===correct?'Good thinking! ':'Let’s try another way. ')+esc(selected===correct?why:'Hint: '+hint)+'</div>':'')+
+ (has?'<div class="feedback show '+(selected===correct?'good':'try')+'">'+(selected===correct?'Good thinking! ':'No worries. Read the situation again, try once more or ask for a hint. ')+esc(selected===correct?why:'You can still change your answer. A hint is available if you need one.')+'</div>':'')+
  '<div class="hint-row"><button class="hint-btn" type="button" data-hint="'+key+'">Show a hint</button><span class="hint-text '+(state.hints[key]?'':'hidden')+'">'+esc(hint)+'</span></div></section>';
 }
 function answerChoice(key,val,correct){const n=Number(val);if(state.first[key]===undefined)state.first[key]=n;state.answers[key]=n;state.attempts[key]=(state.attempts[key]||0)+1;state.history[key]=state.history[key]||[];state.history[key].push({answer:n,correct:n===correct,at:new Date().toISOString()});play(n===correct?'correct':'wrong');saveProgress(false);render();}
@@ -271,12 +271,12 @@ function metric(key){return state.answers[key]===undefined?0:1}
 function skillLevels(){
  const teacher=state.teacher;
  function level(key,auto){const v=teacher[key]||'not-observed';if(v==='independent')return auto?'independent':'developing';if(v==='developing')return 'developing';if(v==='support')return 'support';return 'pending'}
- const communicationAuto=state.answers.comm1===1&&state.answers.comm2===2&&String(state.notes.commOwn||'').trim().length>=12;
- const englishAuto=state.answers.eng2===0&&state.answers.engOrderCorrect===true&&String(state.notes.engOwn||'').trim().length>=12;
- const speakingAuto=String(state.notes.speechOpen||'').trim().length>6&&String(state.notes.speechPoint||'').trim().length>10&&String(state.notes.speechClose||'').trim().length>6;
- const creativeAuto=[state.notes.idea1,state.notes.idea2,state.notes.idea3].filter(x=>String(x||'').trim().length>5).length>=2&&state.answers.creative1===1&&state.answers.creative2===2;
- const digitalAuto=state.answers.digital1===1&&state.answers.digital2===2&&state.answers.digital3===1&&String(state.notes.aiPrompt||'').length>50;
- const mathScore=['math1','math2','math3','math4','math5'].filter(k=>state.answers[k]===({math1:2,math2:0,math3:1,math4:2,math5:2}[k])).length;
+ const communicationAuto=state.answers.comm1===1&&state.answers.comm2===2&&!state.hints.comm1&&!state.hints.comm2&&String(state.notes.commOwn||'').trim().length>=12;
+ const englishAuto=state.answers.eng2===0&&!state.hints.eng2&&state.answers.engOrderCorrect===true&&String(state.notes.engOwn||'').trim().length>=12;
+ const speakingAuto=!state.hints.speak1&&!state.hints.speak2&&String(state.notes.speechOpen||'').trim().length>6&&String(state.notes.speechPoint||'').trim().length>10&&String(state.notes.speechClose||'').trim().length>6;
+ const creativeAuto=[state.notes.idea1,state.notes.idea2,state.notes.idea3].filter(x=>String(x||'').trim().length>5).length>=2&&state.answers.creative1===1&&state.answers.creative2===2&&!state.hints.creative1&&!state.hints.creative2;
+ const digitalAuto=state.answers.digital1===1&&state.answers.digital2===2&&state.answers.digital3===1&&!state.hints.digital1&&!state.hints.digital2&&!state.hints.digital3&&String(state.notes.aiPrompt||'').length>50;
+ const mathScore=['math1','math2','math3','math4','math5'].filter(k=>state.first[k]===({math1:2,math2:0,math3:1,math4:2,math5:2}[k])&&!state.hints[k]).length;
  return [
   {key:'communication',name:'Confidence & Communication',score:communicationAuto?'Scenario + own response':'Needs a response',auto:communicationAuto,level:level('communication',communicationAuto),note:'Kind response, listening and own words.'},
   {key:'english',name:'Spoken English',score:(state.answers.engOrderCorrect?1:0)+'/1 sentence + dialogue',auto:englishAuto,level:level('english',englishAuto),note:'Sentence order and original English sentences.'},
@@ -295,7 +295,7 @@ function renderSkillCheck(){
  '<div class="note"><b>Teacher assessment guidance:</b> Choose “Independent” only after hearing or seeing an independent attempt. Choose “Needed support” when you had to explain, model or reveal hints. Leave “Not observed yet” when there was not enough evidence.</div></section>';
 }
 function levelLabel(v){return v==='independent'?'Independent':v==='developing'?'Developing':v==='support'?'Needs Support':'Not Observed'}
-function reportData(){return {academy:'Lazy2Learn4Me Academy',lesson:'Day 03 – Alya’s Superpower Adventure',student:state.name||'Learner',submittedAt:new Date().toISOString(),skillAssessments:skillLevels().map(s=>({skill:s.name,level:levelLabel(s.level),evidence:s.score,teacherNote:s.note,teacherObservation:state.teacher[s.key]||'not-observed'})),firstAttempts:state.first,allAnswers:state.answers,attemptHistory:state.history,attemptCounts:state.attempts,hintsUsed:state.hints,studentResponses:state.notes,teacherObservations:state.teacher,speechObservation:state.teacherSpeech,reflection:state.reflection,nextGoal:state.nextGoal,favouriteMission:state.favourite,mathIndependentScore:['math1','math2','math3','math4','math5'].filter(k=>state.first[k]===({math1:2,math2:0,math3:1,math4:2,math5:2}[k])).length+'/5',assessmentNote:'Learning indicators only, not a formal grade. Independent status must be based on teacher observation.'}}
+function reportData(){return {academy:'Lazy2Learn4Me Academy',lesson:'Day 03 – Alya’s Superpower Adventure',student:state.name||'Learner',submittedAt:new Date().toISOString(),skillAssessments:skillLevels().map(s=>({skill:s.name,level:levelLabel(s.level),evidence:s.score,teacherNote:s.note,teacherObservation:state.teacher[s.key]||'not-observed'})),firstAttempts:state.first,allAnswers:state.answers,attemptHistory:state.history,attemptCounts:state.attempts,hintsUsed:state.hints,studentResponses:state.notes,teacherObservations:state.teacher,speechObservation:state.teacherSpeech,reflection:state.reflection,nextGoal:state.nextGoal,favouriteMission:state.favourite,mathIndependentScore:['math1','math2','math3','math4','math5'].filter(k=>state.first[k]===({math1:2,math2:0,math3:1,math4:2,math5:2}[k])&&!state.hints[k]).length+'/5',assessmentNote:'Learning indicators only, not a formal grade. Independent status must be based on teacher observation.'}}
 function readFormFields(){
  const ids=['commOwn','engOwn','speechOpen','speechPoint','speechClose','idea1','idea2','idea3','creativeWhy','aiTopic','aiFormat','aiGoal','reflection','nextGoal'];
  ids.forEach(id=>{const el=document.getElementById(id);if(el)state.notes[id]=el.value});
