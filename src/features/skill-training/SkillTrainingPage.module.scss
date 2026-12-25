@@ -1,9 +1,9 @@
 @use '../../styles/mixins' as *;
 
 .heroBand {
-  background: radial-gradient(circle at 15% 18%, rgba(45, 212, 191, 0.2), transparent 45%),
-    radial-gradient(circle at 88% 12%, rgba(251, 191, 36, 0.24), transparent 42%),
-    linear-gradient(180deg, #eaf6ff 0%, #fffbf4 100%);
+  background: radial-gradient(circle at 15% 18%, rgba(111, 152, 100, 0.22), transparent 45%),
+    radial-gradient(circle at 88% 12%, rgba(229, 169, 61, 0.25), transparent 42%),
+    linear-gradient(180deg, #E4EEE3 0%, #F4EBDD 100%);
   padding-top: var(--space-10);
   padding-bottom: var(--space-10);
 }

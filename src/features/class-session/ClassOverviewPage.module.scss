@@ -2,8 +2,8 @@
 
 .heroBand {
   background: radial-gradient(circle at 10% 15%, rgba(251, 191, 36, 0.22), transparent 40%),
-    radial-gradient(circle at 86% 24%, rgba(45, 212, 191, 0.22), transparent 44%),
-    linear-gradient(180deg, #fff6e5 0%, #fffbf4 100%);
+    radial-gradient(circle at 86% 24%, rgba(111, 152, 100, 0.22), transparent 44%),
+    linear-gradient(180deg, #FBECCB 0%, #F4EBDD 100%);
   padding-top: var(--space-10);
   padding-bottom: var(--space-12);
 }
@@ -93,7 +93,7 @@
 }
 
 .mentorCard {
-  background: linear-gradient(160deg, #ffffff 0%, #fffbeb 100%);
+  background: linear-gradient(160deg, #FFFCF5 0%, #FFF8E8 100%);
   border: 2px solid var(--color-mango-100);
   border-radius: var(--radius-xl);
   padding: var(--space-6);

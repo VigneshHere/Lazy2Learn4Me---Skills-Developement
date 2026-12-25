@@ -2,7 +2,7 @@
 
 .footer {
   margin-top: auto;
-  background: linear-gradient(180deg, #0f2f34 0%, #0b2227 100%);
+  background: linear-gradient(180deg, #1E5948 0%, #123A2D 100%);
   color: #e2f5f2;
   padding-top: var(--space-12);
   padding-bottom: var(--space-8);
@@ -116,3 +116,6 @@
   align-items: center;
   gap: 0.35rem;
 }
+
+.footerLogo { width: 44px; height: 44px; object-fit: contain; border-radius: 10px; background: #fff; }
+@media(max-width: 640px) { .grid { gap: var(--space-6); } .bottom { font-size: .78rem; } }

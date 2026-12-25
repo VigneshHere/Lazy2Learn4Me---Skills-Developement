@@ -15,7 +15,7 @@ export function ClassSpotlightSection() {
           eyebrow="Your Learning Journey"
           eyebrowTone="amber"
           title="Choose Your Class Day"
-          subtitle="Class 01 – Discover Your Skills and Class 02 – Strong Foundations are both available. Continue your journey from either class card."
+          subtitle="Your learning journey is organised into phases and class days. Choose an available lesson, then continue to the next step."
         />
         <div className={styles.spotlightGrid}>
           {activeClasses.map((academyClass) => (

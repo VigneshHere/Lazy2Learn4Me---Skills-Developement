@@ -19,8 +19,7 @@ export function ProgressSummary({
         <div className={styles.copy}>
           <h2 className={styles.title}>Unga Journey Start Aaga Ready!</h2>
           <p className={styles.desc}>
-            Phase 1 preview mode — progress tracking & achievement badges will unlock automatically
-            once Phase 2 activities are connected.
+            Completed lesson markers are saved in this browser. Open the Learning Hub to continue your next available activity.
           </p>
         </div>
       </div>
@@ -32,7 +31,7 @@ export function ProgressSummary({
         </div>
         <div className={styles.statBox}>
           <span className={styles.statValue}>{activeClasses}</span>
-          <span className={styles.statLabel}>Open Class</span>
+          <span className={styles.statLabel}>Open Lessons</span>
         </div>
         <div className={styles.statBox}>
           <span className={styles.statValue}>{futureClasses}</span>

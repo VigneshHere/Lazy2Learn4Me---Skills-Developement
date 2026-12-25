@@ -75,7 +75,7 @@
   align-items: center;
   gap: var(--space-4);
 
-  @include lg {
+  @include xl {
     display: flex;
   }
 }
@@ -93,7 +93,7 @@
   box-shadow: var(--shadow-soft);
   @include focus-ring;
 
-  @include lg {
+  @include xl {
     display: none;
   }
 }
@@ -140,4 +140,9 @@
   font-size: 0.85rem;
   color: var(--color-ink-muted);
   text-align: center;
+}
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .desktopNav { display: none; }
+  .menuToggle { display: inline-flex; }
 }

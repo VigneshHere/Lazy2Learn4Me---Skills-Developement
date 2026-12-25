@@ -1,6 +1,8 @@
 import { useMemo, useState } from 'react';
 import { CheckCircle2, ChevronLeft, ChevronRight, Download, LockKeyhole, Sparkles, Star } from 'lucide-react';
 import './day-one-demo.scss';
+import { playSound } from '../../lib/sound-effects';
+import { markClassCompleted } from '../../lib/student-progress';
 
 type Answers = Record<string, string>;
 const skillCards = [
@@ -18,34 +20,22 @@ const mathQuestions = [
   {q:'A journey of 120 km takes 2 hours. Average speed?',opts:['40 km/h','50 km/h','60 km/h','80 km/h'],a:'60 km/h',why:'Speed = distance ÷ time = 120 ÷ 2 = 60 km/h.'},
 ];
 const timeline = ['Welcome & discover','Confidence & communication','Spoken English','Public speaking','Creative thinking','Digital skills','Maths & logical reasoning','Reflection & finish'];
-function sendReport(payload: object) {
-  const data = payload as {
-    student: { name: string; grade: string; guardian: string; guardianEmail: string };
-    answers: Record<string, string>;
-    mathsAndLogic: { question: string; selected: string; correct: string; correctAnswer: boolean }[];
-    score: string;
-    submittedAt: string;
-  };
-  const bodyLines = [
-    'Lazy2Learn4Me Academy | Class 01 – Discover Your Skills',
-    'Submitted: ' + data.submittedAt,
-    'Student: ' + data.student.name + ' | Grade: ' + data.student.grade,
-    'Parent/Guardian: ' + (data.student.guardian || 'Not provided'),
-    'Parent email: ' + (data.student.guardianEmail || 'Not provided'),
-    '',
-    'ACTIVITY ANSWERS',
-    ...Object.entries(data.answers).map(([key, value]) => key.toUpperCase() + ': ' + value),
-    '',
-    'MATHS & LOGIC: ' + data.score,
-    ...data.mathsAndLogic.map((item, i) => (i + 1) + '. ' + item.question + ' | Student: ' + item.selected + ' | Correct: ' + item.correct + ' | ' + (item.correctAnswer ? 'Correct' : 'Review')),
-    '',
-    'Please review and use these responses to plan the next lesson.',
-  ];
-  const compose =
-    'https://mail.google.com/mail/?view=cm&fs=1&to=lazy2learn4me%40gmail.com&su=' +
-    encodeURIComponent('Lazy2Learn4Me | Class 01 student report - ' + data.student.name) +
-    '&body=' + encodeURIComponent(bodyLines.join(String.fromCharCode(10)));
-  window.location.assign(compose);
+const TEACHER_WHATSAPP_NUMBER = '';
+function shareWhatsAppReport(payload: object) {
+ const data = payload as {student:{name:string;grade:string};answers:Record<string,string>;mathsAndLogic:{question:string;selected:string;correctAnswer:boolean}[];score:string;submittedAt:string};
+ const lines=['Lazy2Learn4Me Academy | Class 01 report','Student: '+data.student.name+' | Grade '+data.student.grade,'Submitted: '+data.submittedAt,'','ACTIVITY RESPONSES',...Object.entries(data.answers).map(([k,v])=>k.toUpperCase()+': '+v),'','MATHS QUIZ RESPONSES: '+data.score,'Note: this is not an independent Maths assessment; teacher support may have been provided.',...data.mathsAndLogic.map((q,i)=>(i+1)+'. '+q.question+' | '+q.selected+' | '+(q.correctAnswer?'Correct response':'Review'))];
+ const message=lines.join(String.fromCharCode(10)).slice(0,5000);
+ const url=TEACHER_WHATSAPP_NUMBER?'https://wa.me/'+TEACHER_WHATSAPP_NUMBER+'?text='+encodeURIComponent(message):'https://wa.me/?text='+encodeURIComponent(message);
+ window.open(url,'_blank','noopener,noreferrer');
+}
+function printReport(payload: object) {
+ const escapeHtml=(value:string)=>value.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+ const text=escapeHtml(JSON.stringify(payload,null,2));
+ const w=window.open('','_blank');
+ if(!w){window.alert('Please allow pop-ups to print or save this report as PDF.');return;}
+ w.document.open();
+ w.document.write('<!doctype html><html><head><meta charset="utf-8"><title>Lazy2Learn4Me Day 1 Report</title><style>body{font:14px Arial,sans-serif;color:#244338;padding:28px;max-width:850px;margin:auto}h1{color:#1E5948}p{line-height:1.5;color:#526457}pre{white-space:pre-wrap;overflow-wrap:anywhere;background:#F7F0E4;padding:18px;border-radius:12px;font:12px/1.6 ui-monospace,monospace}button{padding:10px 16px;background:#1E5948;color:white;border:0;border-radius:8px;font-weight:bold}@media print{button{display:none}body{padding:0}}</style></head><body><h1>Lazy2Learn4Me Academy</h1><h2>Day 01 · Discover Your Skills</h2><p>Teacher report. Choose Print → Save as PDF.</p><pre>'+text+'</pre><button onclick="window.print()">Print / Save as PDF</button></body></html>');
+ w.document.close();
 }
 function saveReport(payload: object) {
   const blob = new Blob([JSON.stringify(payload,null,2)],{type:'application/json'});
@@ -65,11 +55,11 @@ export function DayOneDemo() {
   const score=mathQuestions.reduce((n,q,i)=>n+(quiz[i]===q.a?1:0),0);
   const report=useMemo(()=>({programme:'Lazy2Learn4Me Academy',class:'Class 01 – Discover Your Skills',submittedAt:new Date().toISOString(),student,guardianConsent:consent,answers,mathsAndLogic:mathQuestions.map((q,i)=>({question:q.q,selected:quiz[i]||'Not answered',correct:q.a,correctAnswer:quiz[i]===q.a})),score:score+'/'+mathQuestions.length,reflection:answers.reflection||''}),[student,consent,answers,quiz,score]);
   const update=(key:string,value:string)=>setAnswers(p=>({...p,[key]:value}));
-  const next=()=>setStep(s=>Math.min(7,s+1));
-  const back=()=>setStep(s=>Math.max(-1,s-1));
-  const start=()=>{if(student.name.trim()&&student.grade&&consent) setStep(0);};
+  const next=()=>{playSound('tap');setStep(s=>Math.min(7,s+1));};
+  const back=()=>{playSound('tap');setStep(s=>Math.max(-1,s-1));};
+  const start=()=>{if(student.name.trim()&&student.grade&&consent){playSound('tap');setStep(0);}};
   if(finished && showDayTwo) return <div className="daytwo-embed"><iframe title="Lazy2Learn4Me Day 2 activities" src={`${import.meta.env.BASE_URL}class-02.html`} /></div>;
-  if(finished) return <div className="dayone"><div className="finish-card"><span className="finish-icon">🎉</span><p className="eyebrow">CLASS 01 COMPLETE</p><h1>Super work, {student.name.split(' ')[0]}!</h1><p>You explored six important skills and completed your first learning journey.</p><div className="score-panel"><strong>{score}/{mathQuestions.length}</strong><span>Maths & logic score</span></div><div className="finish-actions"><button className="primary" onClick={()=>saveReport(report)}><Download size={18}/> Download teacher report</button><button className="secondary" onClick={()=>sendReport(report)}>Email report to teacher</button></div><p className="fineprint">Your report stays on this device until you choose to download it or send it. Email opens Gmail with the report details filled in; press Send there.</p><div className="continue-day"><h2>Ready for the next step?</h2><p>Continue to Day 2 without opening a new student link.</p><button className="primary" onClick={()=>setShowDayTwo(true)}>Continue to Day 2 <ChevronRight size={18}/></button></div></div></div>;
+  if(finished) return <div className="dayone"><div className="finish-card"><span className="finish-icon">🎉</span><p className="eyebrow">CLASS 01 COMPLETE</p><h1>Super work, {student.name.split(' ')[0]}!</h1><p>You explored six important skills and completed your first learning journey.</p><div className="score-panel"><strong>{Object.keys(quiz).length}/{mathQuestions.length}</strong><span>Maths questions answered</span></div><div className="finish-actions"><button className="primary" onClick={()=>shareWhatsAppReport(report)}>Share via WhatsApp</button><button className="secondary" onClick={()=>printReport(report)}>Print / Save PDF</button><button className="secondary" onClick={()=>saveReport(report)}><Download size={18}/> Download JSON</button></div><p className="fineprint">WhatsApp opens with a prepared message. Review it and tap Send. PDF opens the browser print dialog. JSON is the data backup.</p><div className="continue-day"><h2>Ready for the next step?</h2><p>Continue to Day 2 without opening a new student link.</p><button className="primary" onClick={()=>{playSound('unlock');setShowDayTwo(true);}}>Continue to Day 2 <ChevronRight size={18}/></button></div></div></div>;
   return <div className="dayone">
     <header className="d1-header"><a className="d1-brand" href="#"><img className="brand-logo" src={`${import.meta.env.BASE_URL}assets/lazy2learn4me-logo.webp`} alt="Lazy2Learn4Me logo"/><span>Lazy2Learn4Me<small>ACADEMY</small></span></a><span className="class-pill">CLASS 01 · DAY 1</span></header>
     {step===-1 ? <section className="d1-hero"><div className="hero-copy"><span className="eyebrow">YOUR FIRST SKILL ADVENTURE</span><h1>Discover the <em>superpowers</em> inside you.</h1><p>Six real-life skills. Fun challenges. One confident you. Ready to begin?</p><div className="hero-chips"><span>🌟 Confidence</span><span>💬 English</span><span>🎤 Speaking</span><span>💡 Creativity</span><span>🛡️ Digital safety</span><span>🧠 Maths & logic</span></div></div><div className="hero-art"><div className="sun-disc">✦</div><div className="orbit orbit-one">💬</div><div className="orbit orbit-two">💡</div><div className="orbit orbit-three">🧠</div><div className="hero-book">YOUR<br/>IDEAS<br/><b>MATTER.</b></div><div className="hero-caption">Curiosity is your superpower.</div></div><div className="profile-card"><div><span className="eyebrow">LET'S GET STARTED</span><h2>First, tell us about you</h2><p>Only the basic details needed for today's class.</p></div><div className="profile-grid"><label>Student name<input value={student.name} onChange={e=>setStudent(p=>({...p,name:e.target.value}))} placeholder="Your first name" maxLength={60}/></label><label>Grade / Standard<select value={student.grade} onChange={e=>setStudent(p=>({...p,grade:e.target.value}))}><option value="">Choose grade</option>{['6','7','8','9','10','11','12'].map(x=><option key={x} value={x}>Grade {x}</option>)}</select></label><label>Parent / Guardian name <span className="optional">(optional)</span><input value={student.guardian} onChange={e=>setStudent(p=>({...p,guardian:e.target.value}))} placeholder="Parent or guardian" maxLength={60}/></label><label>Parent email <span className="optional">(optional)</span><input type="email" value={student.guardianEmail} onChange={e=>setStudent(p=>({...p,guardianEmail:e.target.value}))} placeholder="For class communication" maxLength={100}/></label></div><label className="consent"><input type="checkbox" checked={consent} onChange={e=>setConsent(e.target.checked)}/><span>I am a parent/guardian, or I have my parent/guardian's permission to take part and submit these learning answers to my teacher.</span></label><button className="primary start-button" disabled={!student.name.trim()||!student.grade||!consent} onClick={start}>Start my class <ChevronRight size={19}/></button><p className="privacy"><LockKeyhole size={14}/> Please do not enter your home address, phone number, passwords or private information.</p></div></section> :
@@ -77,8 +67,8 @@ export function DayOneDemo() {
     <section className="lesson-wrap">
       {step===0 && <article className="lesson-card intro"><span className="eyebrow">WELCOME, {student.name.toUpperCase()}!</span><div className="character-mentors"><div><img src={`${import.meta.env.BASE_URL}assets/alya.webp`} alt="Alya"/><b>Alya</b></div><div><img src={`${import.meta.env.BASE_URL}assets/lazy-sir.webp`} alt="Lazy Sir"/><b>Lazy Sir</b></div><div><img src={`${import.meta.env.BASE_URL}assets/rayan.webp`} alt="Rayan"/><b>Rayan</b></div></div><h1>Skills are your everyday <em>superpowers.</em></h1><p>Marks matter, but life also asks you to communicate, solve problems, think creatively, use technology safely and make decisions.</p><div className="mentor-note"><span>🧑‍🏫</span><div><b>Lazy Sir says:</b><p>“Perfect-aa answer sollanum nu pressure illa. Honest-aa try pannunga. Mistake-na learning-oda part!”</p></div></div><div className="mini-grid">{skillCards.map(c=><div key={c.id}><span>{c.icon}</span><b>{c.title}</b></div>)}<div><span>🧠</span><b>Maths & Logic</b></div></div><p className="challenge">Today's mission: discover what you can already do and choose one skill to grow.</p></article>}
       {step>=1&&step<=5 && (()=>{const c=skillCards[step-1];if(!c)return null;return <article className="lesson-card"><div className="lesson-heading"><span className="big-icon">{c.icon}</span><span className="eyebrow">SKILL {c.n} · {c.tag}</span></div><h1>{c.title}</h1><p className="lesson-copy">{c.copy}</p><div className="activity-box"><span className="eyebrow">YOUR TURN · ACTIVITY</span><h3>{c.task}</h3><textarea value={answers[c.id]||''} onChange={e=>update(c.id,e.target.value)} placeholder={c.placeholder} rows={5} maxLength={500}/><span className="char-count">{(answers[c.id]||'').length}/1200</span></div><div className="tip"><Sparkles size={17}/><span>Tip: Think in your own words. There is no need to copy a model answer.</span></div></article>})()}
-      {step===6 && <article className="lesson-card"><span className="eyebrow">SKILL 06 · THINK SMART</span><h1>Maths & Logical Reasoning</h1><p className="lesson-copy">Competitive exams use basic concepts in clever ways. Build accuracy first, then speed. Try these five foundation questions.</p><div className="quiz-list">{mathQuestions.map((q,i)=><div className="quiz-item" key={q.q}><div className="quiz-q"><span>Q{i+1}</span><b>{q.q}</b></div><div className="quiz-options">{q.opts.map(o=><button key={o} className={quiz[i]===o?'chosen':''} onClick={()=>setQuiz(p=>({...p,[i]:o}))}>{o}</button>)}</div>{showAnswers&&<p className={quiz[i]===q.a?'right':'explain'}>{quiz[i]===q.a?'Correct! ':'Answer: '+q.a+'. '}{q.why}</p>}</div>)}</div><button className="text-button" onClick={()=>setShowAnswers(v=>!v)}>{showAnswers?'Hide explanations':'Check answers & explanations'}</button></article>}
-      {step===7 && <article className="lesson-card"><span className="eyebrow">FINAL REFLECTION</span><h1>Your next step starts <em>today.</em></h1><p className="lesson-copy">Pause and think about what you discovered. Your answers help your teacher plan the next class.</p><div className="activity-box"><h3>1. Which skill do you most want to improve, and why?</h3><textarea rows={3} value={answers.reflection||''} onChange={e=>update('reflection',e.target.value)} placeholder="I want to improve... because..." maxLength={1200}/></div><div className="activity-box"><h3>2. What is one small action you will try this week?</h3><textarea rows={3} value={answers.action||''} onChange={e=>update('action',e.target.value)} placeholder="This week, I will..." maxLength={1200}/></div><div className="report-preview"><CheckCircle2/><div><b>Your class report is ready</b><p>{student.name} · Grade {student.grade} · Maths score {score}/5</p></div></div><button className="primary finish-button" onClick={()=>setFinished(true)}>Finish class & prepare report <Star size={18}/></button></article>}
+      {step===6 && <article className="lesson-card"><span className="eyebrow">SKILL 06 · THINK SMART</span><h1>Maths & Logical Reasoning</h1><p className="lesson-copy">Competitive exams use basic concepts in clever ways. Build accuracy first, then speed. Try these five foundation questions.</p><div className="quiz-list">{mathQuestions.map((q,i)=><div className="quiz-item" key={q.q}><div className="quiz-q"><span>Q{i+1}</span><b>{q.q}</b></div><div className="quiz-options">{q.opts.map(o=><button key={o} className={quiz[i]===o?'chosen':''} onClick={()=>{setQuiz(p=>({...p,[i]:o}));playSound(o===q.a?'correct':'wrong');}}>{o}</button>)}</div>{showAnswers&&<p className={quiz[i]===q.a?'right':'explain'}>{quiz[i]===q.a?'Correct! ':'Answer: '+q.a+'. '}{q.why}</p>}</div>)}</div><button className="text-button" onClick={()=>{setShowAnswers(v=>!v);playSound('hint');}}>{showAnswers?'Hide explanations':'Check answers & explanations'}</button></article>}
+      {step===7 && <article className="lesson-card"><span className="eyebrow">FINAL REFLECTION</span><h1>Your next step starts <em>today.</em></h1><p className="lesson-copy">Pause and think about what you discovered. Your answers help your teacher plan the next class.</p><div className="activity-box"><h3>1. Which skill do you most want to improve, and why?</h3><textarea rows={3} value={answers.reflection||''} onChange={e=>update('reflection',e.target.value)} placeholder="I want to improve... because..." maxLength={1200}/></div><div className="activity-box"><h3>2. What is one small action you will try this week?</h3><textarea rows={3} value={answers.action||''} onChange={e=>update('action',e.target.value)} placeholder="This week, I will..." maxLength={1200}/></div><div className="report-preview"><CheckCircle2/><div><b>Your class report is ready</b><p>{student.name} · Grade {student.grade} · Maths score {score}/5</p></div></div><button className="primary finish-button" onClick={()=>{markClassCompleted('class-01');playSound('complete');setFinished(true);}}>Finish class & prepare report <Star size={18}/></button></article>}
       <div className="lesson-nav"><button className="secondary" onClick={back}><ChevronLeft size={17}/> Back</button><span>{step===6?'5 quick questions':step===7?'Almost there':'Take your time'}</span>{step<7&&<button className="primary" onClick={next}>Continue <ChevronRight size={17}/></button>}</div>
     </section></>}
     <footer className="d1-footer"><span>LAZY2LEARN4ME ACADEMY</span><span>Understand. Don’t just memorize.</span></footer>

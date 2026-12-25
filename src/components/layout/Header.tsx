@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { AnimatePresence, motion } from 'motion/react';
 import { Menu, Rocket, X } from 'lucide-react';
+import { SoundToggle } from '../ui/SoundToggle';
 import { useScrollPosition } from '../../hooks/useScrollPosition';
 import { cx } from '../../lib/cx';
 import { Button } from '../ui/Button';
@@ -46,9 +47,10 @@ export function Header() {
 
           <div className={styles.desktopNav}>
             <Navigation />
+            <SoundToggle />
             <Button to="/skill-training" size="sm">
               <Rocket size={16} aria-hidden="true" />
-              Explore Skills
+              Continue Learning
             </Button>
           </div>
 
@@ -97,6 +99,7 @@ export function Header() {
               </div>
 
               <Navigation orientation="vertical" onNavigate={() => setDrawerOpen(false)} />
+              <SoundToggle />
 
               <div className={styles.drawerFooter}>
                 <Button
@@ -105,9 +108,9 @@ export function Header() {
                   fullWidth
                   onClick={() => setDrawerOpen(false)}
                 >
-                  View All Class Plans
+                  Open Learning Hub
                 </Button>
-                <p className={styles.drawerNote}>Class 01 and Class 02 are open</p>
+                <p className={styles.drawerNote}>Lessons are organised inside the Learning Hub</p>
               </div>
             </motion.aside>
           </>

@@ -1,4 +1,5 @@
-import { Link } from 'react-router-dom';
+import { Link, useLocation } from 'react-router-dom';
+import { useEffect } from 'react';
 import { motion } from 'motion/react';
 import { ArrowLeft } from 'lucide-react';
 import { Section } from '../../components/layout/Section';
@@ -14,6 +15,12 @@ import styles from './SkillTrainingPage.module.scss';
 
 export function SkillTrainingPage() {
   useDocumentTitle('Skill Training');
+  const location = useLocation();
+  useEffect(() => {
+    if (location.hash !== '#skills') return;
+    const target = document.getElementById('skills');
+    if (target) window.setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80);
+  }, [location.hash]);
   const activeClasses = ACADEMY_CLASSES.filter((item) => item.status === 'available');
   const futureClasses = ACADEMY_CLASSES.filter((item) => item.status === 'coming-soon');
 

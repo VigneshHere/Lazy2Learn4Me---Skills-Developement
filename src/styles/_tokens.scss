@@ -1,123 +1,22 @@
-// =============================================================================
-// Lazy2Learn4Me Academy — Design Tokens
-// Premium 3D Animated Storybook Palette, Depth, Radii & Motion Tokens
-// =============================================================================
-
+// Lazy2Learn4Me Academy — Forest & Marigold Storybook design system
 :root {
-  // ---- Surfaces & Canvas ----
-  --color-canvas: #fffbf4;
-  --color-canvas-warm: #fff5e6;
-  --color-surface: #ffffff;
-  --color-surface-soft: #fff8ee;
-  --color-surface-sky: #eef7ff;
-  --color-surface-mint: #effcf8;
-
-  // ---- Ink & Borders ----
-  --color-ink: #1e293b;
-  --color-ink-secondary: #475569;
-  --color-ink-muted: #64748b;
-  --color-border-subtle: rgba(30, 41, 59, 0.08);
-  --color-border-strong: rgba(30, 41, 59, 0.14);
-
-  // ---- Brand Accents ----
-  --color-teal-50: #f0fdfa;
-  --color-teal-100: #ccfbf1;
-  --color-teal-400: #2dd4bf;
-  --color-teal-500: #14b8a6;
-  --color-teal-600: #0d9488;
-  --color-teal-700: #0f766e;
-  --color-teal-800: #115e59;
-
-  --color-mango-50: #fffbeb;
-  --color-mango-100: #fef3c7;
-  --color-mango-300: #fcd34d;
-  --color-mango-400: #fbbf24;
-  --color-mango-500: #f59e0b;
-  --color-mango-600: #d97706;
-  --color-mango-700: #b45309;
-
-  --color-coral-50: #fff1f2;
-  --color-coral-100: #ffe4e6;
-  --color-coral-300: #fda4af;
-  --color-coral-400: #fb7185;
-  --color-coral-500: #f43f5e;
-  --color-coral-600: #e11d48;
-
-  --color-sky-50: #f0f9ff;
-  --color-sky-100: #e0f2fe;
-  --color-sky-300: #7dd3fc;
-  --color-sky-500: #0ea5e9;
-  --color-sky-600: #0284c7;
-  --color-sky-700: #0369a1;
-
-  --color-violet-50: #f5f3ff;
-  --color-violet-100: #ede9fe;
-  --color-violet-300: #c4b5fd;
-  --color-violet-500: #8b5cf6;
-  --color-violet-600: #7c3aed;
-
-  --color-emerald-50: #ecfdf5;
-  --color-emerald-100: #d1fae5;
-  --color-emerald-300: #6ee7b7;
-  --color-emerald-500: #10b981;
-  --color-emerald-600: #059669;
-
-  // ---- Semantic Aliases ----
-  --color-primary: var(--color-teal-600);
-  --color-primary-hover: var(--color-teal-700);
-  --color-primary-lip: var(--color-teal-800);
-  --color-accent: var(--color-mango-400);
-  --color-accent-text: var(--color-mango-700);
-
-  // ---- Typography ----
-  --font-display: 'Fredoka', ui-rounded, 'SF Pro Rounded', 'Segoe UI', system-ui, sans-serif;
-  --font-body: 'Nunito', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
-
-  // ---- Radii ----
-  --radius-xs: 8px;
-  --radius-sm: 12px;
-  --radius-md: 18px;
-  --radius-lg: 24px;
-  --radius-xl: 32px;
-  --radius-pill: 999px;
-
-  // ---- Layered 3D Storybook Shadows ----
-  --shadow-soft: 0 6px 20px -6px rgba(30, 41, 59, 0.09), 0 2px 6px rgba(30, 41, 59, 0.04);
-  --shadow-card: 0 14px 34px -12px rgba(30, 41, 59, 0.13), 0 4px 10px -2px rgba(30, 41, 59, 0.05);
-  --shadow-card-hover: 0 22px 46px -14px rgba(13, 148, 136, 0.2), 0 8px 18px -6px rgba(30, 41, 59, 0.08);
-  --shadow-float: 0 26px 58px -18px rgba(30, 41, 59, 0.18), 0 10px 24px -8px rgba(30, 41, 59, 0.08);
-  --shadow-header: 0 10px 30px -14px rgba(30, 41, 59, 0.14);
-
-  // ---- Spacing ----
-  --space-1: 0.25rem;
-  --space-2: 0.5rem;
-  --space-3: 0.75rem;
-  --space-4: 1rem;
-  --space-5: 1.25rem;
-  --space-6: 1.5rem;
-  --space-8: 2rem;
-  --space-10: 2.5rem;
-  --space-12: 3rem;
-  --space-16: 4rem;
-  --space-20: 5rem;
-  --space-24: 6rem;
-
-  // ---- Layout ----
-  --container-max: 1180px;
-  --container-narrow: 820px;
-  --header-height: 78px;
-
-  // ---- Motion ----
-  --ease-storybook: cubic-bezier(0.22, 1, 0.36, 1);
-  --ease-bounce: cubic-bezier(0.34, 1.56, 0.64, 1);
-  --duration-fast: 160ms;
-  --duration-base: 260ms;
-  --duration-slow: 420ms;
-
-  // ---- Z-Index Layers ----
-  --z-base: 1;
-  --z-sticky: 20;
-  --z-header: 50;
-  --z-drawer: 80;
-  --z-modal: 100;
+  --color-canvas:#F4EBDD; --color-canvas-warm:#EFE3D1; --color-surface:#FFFCF5; --color-surface-soft:#F7F0E4; --color-surface-sky:#E8EFE4; --color-surface-mint:#E4EEE3;
+  --color-ink:#244338; --color-ink-secondary:#4B5F51; --color-ink-muted:#788477; --color-border-subtle:rgba(36,67,56,.12); --color-border-strong:rgba(36,67,56,.22);
+  --color-forest:#1E5948; --color-forest-deep:#244338; --color-leaf-50:#F0F4EA; --color-leaf-100:#E2EBDD; --color-leaf-400:#91AD7D; --color-leaf-500:#6F9864; --color-leaf-700:#4B7146;
+  --color-teal-50:#F0F4EA; --color-teal-100:#E2EBDD; --color-teal-400:#91AD7D; --color-teal-500:#6F9864; --color-teal-600:#1E5948; --color-teal-700:#174838; --color-teal-800:#123A2D;
+  --color-marigold:#E5A93D; --color-mango-50:#FFF8E8; --color-mango-100:#FBECCB; --color-mango-300:#F1CB77; --color-mango-400:#E5A93D; --color-mango-500:#D99728; --color-mango-600:#B8791D; --color-mango-700:#855315;
+  --color-coral-50:#F9EEE8; --color-coral-100:#F2DCD1; --color-coral-300:#DCA18B; --color-coral-400:#C96D54; --color-coral-500:#B75D46; --color-coral-600:#984834;
+  --color-sky-50:#F0F4EA; --color-sky-100:#E2EBDD; --color-sky-300:#B4C8A8; --color-sky-500:#6F9864; --color-sky-600:#4B7146; --color-sky-700:#35543A;
+  --color-violet-50:#F3F0E5; --color-violet-100:#E9E2CE; --color-violet-300:#C7B98D; --color-violet-500:#8E7D4B; --color-violet-600:#716137;
+  --color-emerald-50:#EDF3E9; --color-emerald-100:#DDE9D8; --color-emerald-300:#A6C095; --color-emerald-500:#6F9864; --color-emerald-600:#4B7146;
+  --color-parchment-deep:#EDE0CC; --color-primary:var(--color-forest); --color-primary-hover:var(--color-teal-700); --color-primary-lip:var(--color-teal-800); --color-accent:var(--color-marigold); --color-accent-text:var(--color-mango-700);
+  --font-display:'Fredoka',ui-rounded,'SF Pro Rounded','Segoe UI',system-ui,sans-serif; --font-body:'Nunito',ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif;
+  --radius-xs:8px; --radius-sm:12px; --radius-md:18px; --radius-lg:24px; --radius-xl:32px; --radius-pill:999px;
+  --shadow-soft:0 6px 20px -6px rgba(36,67,56,.10),0 2px 6px rgba(36,67,56,.05);
+  --shadow-card:0 14px 34px -12px rgba(36,67,56,.14),0 4px 10px -2px rgba(36,67,56,.06);
+  --shadow-card-hover:0 22px 46px -14px rgba(30,89,72,.20),0 8px 18px -6px rgba(36,67,56,.08);
+  --shadow-float:0 26px 58px -18px rgba(36,67,56,.20),0 10px 24px -8px rgba(36,67,56,.09); --shadow-header:0 10px 30px -14px rgba(36,67,56,.15);
+  --space-1:.25rem; --space-2:.5rem; --space-3:.75rem; --space-4:1rem; --space-5:1.25rem; --space-6:1.5rem; --space-8:2rem; --space-10:2.5rem; --space-12:3rem; --space-16:4rem; --space-20:5rem; --space-24:6rem;
+  --container-max:1180px; --container-narrow:820px; --header-height:78px; --ease-storybook:cubic-bezier(.22,1,.36,1); --ease-bounce:cubic-bezier(.34,1.56,.64,1);
+  --duration-fast:160ms; --duration-base:260ms; --duration-slow:420ms; --z-base:1; --z-sticky:20; --z-header:50; --z-drawer:80; --z-modal:100;
 }
