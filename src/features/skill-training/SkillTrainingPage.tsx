@@ -42,7 +42,7 @@ export function SkillTrainingPage() {
             <h1>Unga Skill Training Map</h1>
             <p className={styles.subtitle}>
               Day 1-la strengths discover pannalam. Day 2-la foundational skills practice pannalam.
-              Day 3-la ChatGPT-ai smart-aa use panna, prompts create panna and AI answers verify panna kathukkalam.
+              Day 3-la confidence, spoken English, public speaking, creative thinking, digital AI skills and Maths logic ellathayum fun challenges moolama practice pannalam.
               Open-a irukkura class-ai select panni continue pannunga!
             </p>
           </motion.div>
@@ -59,15 +59,15 @@ export function SkillTrainingPage() {
           eyebrow="Your Learning Journey"
           eyebrowTone="amber"
           title="Choose Your Class Day"
-          subtitle="Class 01, Class 02 and Class 03 are available now. Start with the newest AI Explorer Lab or revisit an earlier lesson."
+          subtitle="Class 01, Class 02 and Class 03 are available now. Day 3 is a six-skill adventure with cartoon-led challenges, hints and a full teacher skill check."
         />
         <div className={styles.dayThreeSpotlight}>
           <div className={styles.dayThreeCopy}>
             <Badge tone="amber"><Sparkles size={13} /> New lesson · Class 03</Badge>
-            <h3>AI Explorer Lab</h3>
-            <p>7 guided missions: AI safety, prompt building, visual learning, garden mystery, fact checking, comic creation and a learning skill check.</p>
+            <h3>Alya's Superpower Adventure</h3>
+            <p>Six connected skill missions: communication, Spoken English, public speaking, creative thinking, digital &amp; AI literacy, and Maths &amp; logical reasoning. Real cartoon characters guide every challenge.</p>
           </div>
-          <Link className={styles.dayThreeButton} to="/skill-training/class-03">Start Day 3 Tasks &amp; Skill Check <ArrowRight size={17} /></Link>
+          <Link className={styles.dayThreeButton} to="/skill-training/class-03">Start Day 3 Adventure &amp; Skill Check <ArrowRight size={17} /></Link>
         </div>
         <div className={styles.classesLayout}>
           {activeClasses.map((academyClass, index) => (

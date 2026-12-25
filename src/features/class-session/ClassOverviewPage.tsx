@@ -25,7 +25,7 @@ export function ClassOverviewPage() {
     return (
       <div className={styles.dayTwoWrap}>
         <iframe
-          title={academyClass.slug === 'class-03' ? 'Lazy2Learn4Me Class 03 – AI Explorer Lab' : 'Lazy2Learn4Me Class 02 – Strong Foundations'}
+          title={academyClass.slug === 'class-03' ? 'Lazy2Learn4Me Class 03 – Alya's Superpower Adventure' : 'Lazy2Learn4Me Class 02 – Strong Foundations'}
           src={`${import.meta.env.BASE_URL}${academyClass.slug}.html`}
           loading="lazy"
         />
