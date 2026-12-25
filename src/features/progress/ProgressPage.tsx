@@ -8,7 +8,7 @@ import styles from './ProgressPage.module.scss';
 const journey=[
 {id:'class-01',phase:'Phase 1 · Discover',day:'Day 01',title:'Discover Your Skills',detail:'Recognise your strengths and explore six life skills.',to:'/skill-training/class-01',available:true},
 {id:'class-02',phase:'Phase 1 · Discover',day:'Day 02',title:'Strong Foundations',detail:'Practise Maths, reading, digital basics and creative thinking.',to:'/skill-training/class-02',available:true},
-{id:'class-03',phase:'Phase 1 · Discover',day:'Day 03',title:'Communication in Action',detail:'Build on speaking, listening and expressing ideas.',to:'/skill-training',available:false},
+{id:'class-03',phase:'Phase 1 · Discover',day:'Day 03',title:'AI Explorer Lab',detail:'Learn to ask better questions, create visual learning prompts and verify AI answers.',to:'/skill-training/class-03',available:true},
 {id:'class-04',phase:'Phase 1 · Discover',day:'Day 04',title:'Thinking Creatively',detail:'Explore more ways to solve everyday problems.',to:'/skill-training',available:false},
 {id:'class-05',phase:'Phase 1 · Discover',day:'Day 05',title:'My First Challenge',detail:'Combine skills in a practical mini challenge.',to:'/skill-training',available:false}];
 export function ProgressPage(){

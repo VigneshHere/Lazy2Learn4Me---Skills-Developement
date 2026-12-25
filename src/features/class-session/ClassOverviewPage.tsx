@@ -21,12 +21,12 @@ export function ClassOverviewPage() {
   }
 
   if (academyClass.slug === 'class-01') return <DayOneDemo />;
-  if (academyClass.slug === 'class-02') {
+  if (academyClass.slug === 'class-02' || academyClass.slug === 'class-03') {
     return (
       <div className={styles.dayTwoWrap}>
         <iframe
-          title="Lazy2Learn4Me Class 02 – Strong Foundations"
-          src={`${import.meta.env.BASE_URL}class-02.html`}
+          title={academyClass.slug === 'class-03' ? 'Lazy2Learn4Me Class 03 – AI Explorer Lab' : 'Lazy2Learn4Me Class 02 – Strong Foundations'}
+          src={`${import.meta.env.BASE_URL}${academyClass.slug}.html`}
           loading="lazy"
         />
       </div>
