@@ -1,11 +1,11 @@
 import { Link, useLocation } from 'react-router-dom';
 import { useEffect } from 'react';
 import { motion } from 'motion/react';
-import { ArrowLeft } from 'lucide-react';
+import { ArrowLeft, ArrowRight, Sparkles } from 'lucide-react';
 import { Section } from '../../components/layout/Section';
 import { Badge } from '../../components/ui/Badge';
 import { SectionHeading } from '../../components/ui/SectionHeading';
-import { ACADEMY_CLASSES, PRIMARY_CLASS } from '../../data/classes';
+import { ACADEMY_CLASSES } from '../../data/classes';
 import { SKILL_CATEGORIES } from '../../data/skills';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import { ProgressSummary } from '../progress/ProgressSummary';
@@ -21,7 +21,8 @@ export function SkillTrainingPage() {
     const target = document.getElementById('skills');
     if (target) window.setTimeout(() => target.scrollIntoView({ behavior: 'smooth', block: 'start' }), 80);
   }, [location.hash]);
-  const activeClasses = ACADEMY_CLASSES.filter((item) => item.status === 'available');
+  const activeClasses = ACADEMY_CLASSES.filter((item) => item.status === 'available').sort((a, b) => Number(b.numberLabel.replace(/\\D/g, '')) - Number(a.numberLabel.replace(/\\D/g, '')));
+  const featuredClass = activeClasses[0];
   const futureClasses = ACADEMY_CLASSES.filter((item) => item.status === 'coming-soon');
 
   return (
@@ -58,8 +59,16 @@ export function SkillTrainingPage() {
           eyebrow="Your Learning Journey"
           eyebrowTone="amber"
           title="Choose Your Class Day"
-          subtitle="Class 01 and Class 02 are open now. Each class has its own activities, but both belong to the same Lazy2Learn4Me learning journey."
+          subtitle="Class 01, Class 02 and Class 03 are available now. Start with the newest AI Explorer Lab or revisit an earlier lesson."
         />
+        <div className={styles.dayThreeSpotlight}>
+          <div className={styles.dayThreeCopy}>
+            <Badge tone="amber"><Sparkles size={13} /> New lesson · Class 03</Badge>
+            <h3>AI Explorer Lab</h3>
+            <p>7 guided missions: AI safety, prompt building, visual learning, garden mystery, fact checking, comic creation and a learning skill check.</p>
+          </div>
+          <Link className={styles.dayThreeButton} to="/skill-training/class-03">Start Day 3 Tasks &amp; Skill Check <ArrowRight size={17} /></Link>
+        </div>
         <div className={styles.classesLayout}>
           {activeClasses.map((academyClass, index) => (
             <motion.div
@@ -69,7 +78,7 @@ export function SkillTrainingPage() {
               viewport={{ once: true, amount: 0.2 }}
               transition={{ duration: 0.45, delay: index * 0.08, ease: [0.22, 1, 0.36, 1] }}
             >
-              <ClassCard academyClass={academyClass} featured={academyClass.id === PRIMARY_CLASS.id} />
+              <ClassCard academyClass={academyClass} featured={academyClass.id === featuredClass?.id} />
             </motion.div>
           ))}
         </div>

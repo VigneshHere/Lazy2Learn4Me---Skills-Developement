@@ -87,3 +87,40 @@
   font-size: 1.25rem;
   color: var(--color-ink);
 }
+
+.dayThreeSpotlight {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.4rem;
+  padding: clamp(1.15rem, 3vw, 1.7rem);
+  margin-top: var(--space-6);
+  border: 1px solid rgba(30, 89, 72, .18);
+  border-radius: var(--radius-xl);
+  background: linear-gradient(120deg, #E4EEE3 0%, #FFF7E8 100%);
+  box-shadow: var(--shadow-soft);
+}
+.dayThreeCopy { min-width: 0; }
+.dayThreeCopy h3 { color: var(--color-forest-deep); font: 700 1.45rem var(--font-display); margin: .55rem 0 .3rem; }
+.dayThreeCopy p { color: var(--color-ink-secondary); line-height: 1.55; font-size: .93rem; max-width: 660px; }
+.dayThreeButton {
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  gap: .55rem;
+  min-height: 48px;
+  padding: .8rem 1.15rem;
+  border-radius: 14px;
+  background: var(--color-forest);
+  color: #fff8e9;
+  font-weight: 900;
+  font-size: .88rem;
+  text-align: center;
+  box-shadow: 0 4px 0 #123A2D;
+  flex-shrink: 0;
+}
+.dayThreeButton:hover { background: #174838; transform: translateY(-1px); }
+@media(max-width:700px) {
+  .dayThreeSpotlight { align-items: stretch; flex-direction: column; }
+  .dayThreeButton { width: 100%; }
+}
