@@ -3,366 +3,278 @@
 ### Think · Speak · Create · Solve · Explore
 
 **Student:** Anicha · **Grade:** 6 · **Duration:** 120 minutes  
-**Language:** Natural Tanglish for explanations, with simple English for speaking practice  
-**Teaching style:** Character-led stories, real situations, student attempts, hints and teacher observation
+**Language:** Natural Tanglish for teacher explanations, with simple English for speaking practice.  
+**Approach:** Character-led real-life situations, student first attempts, hints only when needed, student explanations and teacher observations.
 
 ## 1. Day 2 baseline and teaching decisions
 
-The Day 2 report records:
-- Reading comprehension: 4/4 correct.
-- Maths: 5/5 answers were recorded correct, but the teacher helped because the student was unsure or reluctant. Treat this as assisted performance, not proof of independent mastery.
-- Digital basics and safety questions: 3/3 correct.
-- Public-speaking notes were prepared, but the report did not confirm that she delivered them aloud.
-- She reported learning to create an image in ChatGPT.
-- Her creative ideas included using eggshells for plants and caring for a rose stem.
+The Day 2 report records reading comprehension 4/4, Maths 5/5 (but teacher-supported because the student was unsure or reluctant), digital basics/safety 3/3, public-speaking notes prepared but not spoken aloud, interest in creating images with ChatGPT, and creative ideas about eggshells and rose plants.
 
-**Day 3 decisions**
-1. Do not repeat a long reading-comprehension passage. Use short, meaningful English tasks.
-2. Give her real opportunities to speak aloud. Written notes alone are not evidence of public-speaking practice.
-3. Keep Maths low-pressure. Observe the first attempt, provide a hint only when needed, and record the retry separately.
-4. Build on her communication confidence and assembly experience.
-5. Include creativity, safe digital use and AI literacy, but do not let AI take over the whole class.
-6. Every skill must be practised and assessed. Do not give an Independent rating simply because an option was selected correctly.
+For Day 3:
+- Build on her positive confidence and school assembly experience; do not reteach basic stage confidence.
+- Give genuine spoken-English practice, not just written answers.
+- Keep Maths low-pressure. Record the first answer, then a retry or hint separately.
+- Replace the repetitive watering exercise with a design challenge requiring ideation, planning, testing and improvement.
+- Restore the original ChatGPT Magic Words curriculum and let her try a prompt in ChatGPT with teacher/guardian-approved access.
+- Never rate a skill Independent only because a multiple-choice answer was selected. Listen and observe.
 
 ## 2. Learning outcomes
 
-| Skill | Student outcome |
+| Skill | Learning outcome |
 |---|---|
-| Confidence & Communication | Choose a kind response, listen to another person and express her own response. |
-| Spoken English | Build a polite sentence, choose a natural reply and write/say two original sentences. |
-| Public Speaking | Plan a short talk with an opening, main idea and closing, then deliver it aloud. |
-| Creative Thinking | Generate multiple ideas for a real-life problem, choose a safe practical idea and explain why. |
-| Digital Literacy & AI | Protect personal information, question AI claims, recognise AI-made images and build a useful learning prompt. |
-| Maths & Logical Reasoning | Identify patterns, continue a sequence, share equally, use clues and solve a simple budget problem. |
+| Confidence & Communication | Start a friendly conversation, listen and respond respectfully, then say an original sentence. |
+| Spoken English | Build a polite sentence, handle everyday dialogues and speak two original sentences. |
+| Public Speaking | Organise and deliver a short talk with opening, main idea, example and closing. |
+| Creative Thinking & Problem-Solving | Generate three different ideas, create a layout within constraints, test it and improve it. |
+| Digital Literacy & AI | Protect private information, use ChatGPT prompts for learning and creation, and verify AI output. |
+| Maths & Logical Reasoning | Solve visual patterns, equal-sharing, number clues, budget and maze problems. |
 
-The online questions are practice evidence. Teacher observation and the student's spoken explanation help determine the final skill level.
+## 3. Prepare before the class
 
-## 3. Prepare before class
+- Open Learning Hub → Class 03 → **Alya's Superpower Adventure**.
+- Check the six scene backgrounds and original Alya, Rayan and Lazy Sir character images.
+- Keep a notebook and pencil ready for speech reminders, garden ideas and Maths working.
+- Keep a Class 6 textbook nearby for ChatGPT fact checking.
+- Open ChatGPT only with teacher/guardian-approved access. Do not ask the child to create an account for this activity.
+- Never enter a home address, phone number, password, OTP, school login or other private information into an AI tool.
+- Student answers remain in the current browser unless the teacher chooses to download or share a report.
 
-- Open Day 3 from the Learning Hub.
-- Check that Alya, Rayan and Lazy Sir's original character artwork appears.
-- Keep a notebook and pencil ready for the speech plan and garden ideas.
-- Keep the student's current school textbook nearby for AI fact-checking.
-- Explain that she must not enter passwords, OTPs, home addresses, phone numbers, school logins or other private information into ChatGPT or the class website.
-- Sound is optional; visual feedback and teacher explanation must work without it.
+**Teaching rule:** Let the child try first. A hint is not a failure. Do not overwrite the first attempt with a later corrected answer.
 
-The lesson works best when the teacher asks her to explain her choices rather than simply clicking through.
-
-## 4. Two-hour timetable
+## 4. Exact 120-minute timetable
 
 | Time | Activity | Skill |
 |---|---|---|
-| 0–8 min | Welcome to the adventure | Confidence / orientation |
-| 8–24 min | The Friendship Challenge | Confidence & Communication |
-| 24–40 min | The Language Adventure | Spoken English |
-| 40–56 min | The Young Presenter | Public Speaking |
-| 56–61 min | Short break | — |
-| 61–78 min | The Impossible Garden Challenge | Creative Thinking |
-| 78–98 min | The Smart Digital Explorer | Digital Literacy & AI |
-| 98–116 min | The Brain Puzzle Arena | Maths & Logical Reasoning |
-| 116–120 min | Final skill check and report | All six skills |
+| 0–5 min | Welcome to the adventure | Orientation |
+| 5–17 min | The Friendship Conversation | Confidence & Communication |
+| 17–32 min | English Around Me | Spoken English |
+| 32–47 min | The Young Presenter Challenge | Public Speaking |
+| 47–52 min | Break | — |
+| 52–72 min | The Mini Wonder Garden | Creative Thinking |
+| 72–95 min | ChatGPT Learning & Creation Studio | Digital Literacy & AI |
+| 95–110 min | Rayan's Brain Puzzle Arena | Maths & Logical Reasoning |
+| 110–120 min | Six-skill assessment and report | All six skills |
 
-The lesson screens follow this order. Use the timing as a guide, not a reason to rush her.
+Use the timings as guidance, not a reason to rush the child.
 
 ---
 
-## 5. Full teaching notes and Tanglish dialogue
+# 5. Teaching dialogue and activity instructions
 
-### 0–8 min — Welcome to the adventure
-
-**Teacher says:**
-
-"Hi Anicha! Innikki namma normal question-and-answer class panna poradhilla. Alya, Rayan and Lazy Sir kooda six different missions try panna porom.
-
-Oru mission-la communicate pannanum. Innoru mission-la English sentences build pannanum. Stage-la pesuradhu, creative-aa yosikkaradhu, digital tools safe-aa use panradhu, Maths puzzles solve panradhu ellame irukku.
-
-First try-la correct varanum-nu pressure illa. Theriyala-na hint use pannalam. Aana answer epdi vandhuchu-nu un words-la explain panna try pannanum."
-
-Ask:
-- "Innikki endha mission unakku romba interesting-aa irukkum-nu ninaikkira?"
-- "Maths puzzle pathi bayam irukka, illa try panna ready-aa?"
-- "School assembly-la pesumbodhu unakku preparation epdi help aagudhu?"
-
-Let her answer. Don't promise every task will be easy. Tell her that trying and explaining are more important than speed.
-
-### Mission 1 — The Friendship Challenge
-**8–24 min · Confidence & Communication**
-
-**Real-world situation:** A new student is standing alone near the class garden. Rayan wants to welcome her but does not know what to say.
+## 0–5 min — Welcome
 
 **Teacher says:**
 
-"Imagine pannu. Un class-ku pudhusa oru girl join aagura. Ava yaaraiyum theriyama quiet-aa nikkira. Nee enna pannuva?"
+"Hi Anicha! Innikki namma oru six-skill adventure try panna porom. Alya, Rayan and Lazy Sir unakku missions kuduppanga. Oru mission-la communicate pannanum. English-la real-life situations handle pannuvom. Assembly speech prepare pannuvom. Garden design create pannuvom. ChatGPT-ai learning-ku use panna kathukkuvom. Last-la puzzles solve pannuvom.
 
-**Task 1: Choose a welcome sentence**  
-Correct choice: **B — “Hi! Would you like to join us? It’s okay if you want some time.”**
+First try-la correct varanum-nu pressure illa. Theriyala-na hint use pannalam. Aana nee epdi yosichu answer choose panna-nu un words-la explain panna try pannanum."
 
-Explain:
+Ask: "Innikki endha mission unakku romba interesting-aa irukkum-nu ninaikkira?"
 
-"Indha sentence-la rendu important things irukku. First, friendly-aa invite panrom. Second, ava comfortable-aa irukka space kudukrom. Communication-na namma pesuradhu mattum illa; opposite person enna feel panraanga-nu respect panradhu."
+## Mission 1 — The Friendship Conversation
+**5–17 min · Confidence & Communication**
 
-Ask: "Nee andha new student-aa irundha, endha sentence unakku comfortable-aa irukkum?"
+Scenario: A new student has joined the class and is standing alone near the garden.
 
-**Task 2: Listening**  
-Correct choice: **C — Listen, let her finish and ask a gentle follow-up question.**
+Say: "Imagine pannu. Un class-ku pudhusa oru student join aagura. Ava yaaraiyum theriyama quiet-aa nikkira. Nee first enna solluva?"
 
-Explain:
+- **Task 1: Friendly opening.** Correct answer B: “Hi! Would you like to join us? It is okay if you want some time.” Explain that a good invitation is friendly and gives the other person a choice.
+- **Task 2: Listening.** Correct answer C: listen, let her finish and ask a gentle follow-up question. Explain that communication includes listening, not just talking.
+- **Task 3: Continue.** Correct answer B: “No problem. Take your time. We can talk later.” Explain that this respects the other person's feelings.
+- **Own response.** Ask Anicha to write and then say one friendly sentence aloud.
 
-"Active listening-na, namma next enna pesa porom-nu mattum yosikka koodadhu. Avanga enna solraanga-nu full-aa kekkanum. Interrupt panna koodadhu."
+Observe whether she identifies feelings, listens and creates her own response. Confidence is not measured by loudness.
 
-**Task 3: Her own sentence**  
-Ask her to write a friendly sentence in the response box. Then ask her to say it aloud as if she is welcoming a real student.
+## Mission 2 — English Around Me
+**17–32 min · Spoken English**
 
-**Teacher observation:** respectful response, ability to explain why it is kind, own sentence and friendly tone. Do not insist on one exact sentence; many responses can be appropriate.
+Scenario: Alya needs to ask a teacher for help, order a snack and find the school library.
 
-### Mission 2 — The Language Adventure
-**24–40 min · Spoken English**
+Say: "English pesumbodhu romba periya sentence thevai illa. Simple-aa, correct order-la, polite-aa pesina podhum. Ippo namma school-la nadakkura situations practice pannalam."
 
-**Real-world situation:** Alya wants to ask a teacher for help and speak naturally with a classmate.
+- **Word builder:** Expected order: Could / you / please / help / me / ?. Read it aloud slowly, then naturally.
+- **Canteen:** Correct answer B: “Could I have a vegetable sandwich, please?”
+- **Directions:** Correct answer C: “Excuse me, how can I get to the library?”
+- **Conversation:** Correct answer B: “I enjoy drawing. What about you?”
+- **Own sentences:** Write two sentences about something she enjoys and speak them aloud.
 
-**Teacher says:**
+Observe sentence order, natural replies, vocabulary and willingness to speak. Correct one useful pronunciation point at a time.
 
-"English pesumbodhu romba periya sentence use pannanum-nu avasiyam illa. Simple-aa, correct order-la, confident-aa pesina podhum. Ippo namma oru polite sentence build pannalam."
+## Mission 3 — The Young Presenter Challenge
+**32–47 min · Public Speaking**
 
-**Task 1: Word builder**  
-Expected sentence: **Could you please help me?**
+She already participates in school assemblies. This extends her structure and delivery rather than reteaching how to stand on a stage.
 
-Let her tap the words in the right order. Ask her to read the finished sentence aloud twice: first slowly, then naturally as if speaking to her teacher.
+Say: "Nee already assembly-la poems, stories and speeches pesirukka. So innikki stage-la epdi nikkaradhu kathukka poradhilla. Un idea-va audience-ku clear-aa puriya vaikkaradhu practice pannaporom."
 
-**Task 2: Natural reply**  
-Correct choice: **A — “Yes, I would like to.”**
+- **Opening line:** Correct answer B: “Have you ever tried learning for just ten minutes every day?”
+- **Speech structure:** Correct answer C: Opening → Main idea → Closing.
+- Ask her to pick a surprise topic, write an opening, one main point with a real example and a closing.
+- Press **Start 30-second talk** and ask her to deliver the talk aloud.
 
-Ask:
-- "Why is this reply polite?"
-- "Can you say one more way to accept the invitation?"
+Teacher must record actual delivery: not delivered, delivered with full prompt, with reminders, or independently. Observe clarity, logical order, example and delivery. A written plan alone is not public-speaking evidence.
 
-Possible natural response: "Yes, that sounds good."
+## 47–52 min — Break
 
-**Task 3: Her own sentences**  
-Ask her to write two sentences about something she enjoys.
+Give five minutes away from the screen.
 
-Example only; do not make her copy it: "I enjoy drawing. I like creating colourful pictures."
+## Mission 4 — The Mini Wonder Garden
+**52–72 min · Creative Thinking & Problem-Solving**
 
-Ask her to read her own sentences aloud.
+Connect to her Day 2 interest in plants, eggshells and the rose plant. This is a design challenge, not a watering quiz.
 
-**Teacher observation:** sentence order, original sentences, willingness to speak without waiting for perfect grammar. Correct one useful pronunciation or sentence issue at a time.
+Say: "Day 2-la nee plants pathi interesting ideas sonna. Inniki namma oru school courtyard design panna porom. Space small, budget limited. Aana garden beautiful-aa, useful-aa, safe-aa irukkanum. Nee dhaan designer."
 
-### Mission 3 — The Young Presenter
-**40–56 min · Public Speaking**
+**Stage 1 — Garden detective:** Correct answer B: inspect sunlight, available space and the walking route. Explain that good designers observe the site and users before designing.
 
-She already participates in school assembly activities. The purpose is to improve structure, not reteach the basics of standing on a stage.
+**Stage 2 — Three different concepts:** Ask her to write three genuinely different ideas. Do not show examples before her first attempt. If she is stuck, prompt her to think about nature, reuse, learning, comfort or safe movement.
 
-**Real-world situation:** Alya has 30 seconds in the school assembly to speak about a habit that helps students learn.
+**Stage 3 — Build the layout:** Explain the rules:
+- Choose four features.
+- Stay within 10 tokens.
+- Include a clear walking path.
+- Include at least two plant features.
+- Include one learning feature.
 
-**Teacher says:**
+One valid example to use only after her attempt: clear path (2) + flower bed (3) + reused pot corner (2) + learning labels (1) = 8/10 tokens. She should build the layout herself and explain her choices.
 
-"Nee already assembly-la poem, story, speech ellam pannirukka. So innikki namma stage-la nikkaradhu kathukka poradhilla. Un idea-va audience-ku clear-aa puriya vaikkaradhu practice pannaporom."
+**Stage 4 — Test three challenges.**
+- Visitors: correct answer B, keep the route clear and use learning labels.
+- Heavy rain: correct answer C, ask the teacher to inspect the area and adjust safely.
+- Smaller budget: correct answer C, reuse safe, clean materials and simplify the design.
 
-**Task 1: Opening sentence**  
-Correct choice: **B — “Have you ever tried learning for just ten minutes every day?”**
+**Stage 5 — Improve:** Ask her to write one change she would make after the visitor, rain or budget challenge.
 
-Explain that a question can help the audience become interested.
+Observe distinct ideas, use of constraints, layout, trade-offs, safety, adaptation and explanation. A different but well-reasoned design can still be excellent.
 
-**Task 2: Speech order**  
-Correct choice: **C — Opening → Main idea → Closing.**
+## Mission 5 — ChatGPT Learning & Creation Studio
+**72–95 min · Digital Literacy & AI**
 
-- Opening: Get the audience's attention.
-- Main idea: Share one clear point and one example.
-- Closing: Tell the audience what to remember.
+This restores the original ChatGPT Magic Words learning programme.
 
-**Task 3: Prepare a 30-second talk**  
-Ask her to complete:
-1. Opening sentence.
-2. Main point and one example.
-3. Closing sentence.
+Say: "ChatGPT homework-ku answer mattum kudukkura tool illa. Namma oru topic understand panna, visual notes create panna, revision panna, practice questions solve panna use pannalam. Aana answer-ai blind-aa copy panna koodadhu. Namma own thinking important."
 
-Then ask her to stand or sit upright and deliver the talk aloud.
+### Part A — Safety and fact checking
 
-**Teacher observation:** Can she be heard clearly? Does she follow a logical order? Does she look up occasionally rather than reading every word? Can she complete the short talk with or without a prompt?
+Expected choices:
+- Password and OTP request: B, do not share; close the message and tell a trusted adult.
+- Confident AI statement: C, check a trusted source or ask the teacher.
+- Real-looking AI dinosaur image: B, it may be an AI-created illustration; check real evidence.
 
-Do not mark Independent unless you have actually heard her deliver it.
+Explain: "AI confident-aa answer kuduthaalum adhu correct-nu guarantee illa. Textbook or teacher compare pannanum. AI image realistic-aa irundhaalum adhu nadandha event-nu proof illa."
 
-### 56–61 min — Break
+### Part B — The four shortcut groups
 
-Give her five minutes away from the screen. No extra questions during the break.
+The website includes all 26 prompt starters from the original student guide:
 
-### Mission 4 — The Impossible Garden Challenge
-**61–78 min · Creative Thinking & Problem-Solving**
+**Create learning visuals:** /sketch, /mindmap, /flowchart, /infographic, /diagram, /comic, /visualize.
 
-Connect to her Day 2 interest in plants, eggshells and the rose plant.
+**Understand difficult lessons:** /eli5, /simplify, /reallife, /story, /analogy, /stepbystep, /teachme.
 
-**Real-world situation:** Some plants in the school garden look dry after the weekend. The class has a small budget and needs a safe plan.
+**Remember and revise:** /mnemonic, /keywords, /onesheet, /flashcards, /quickrevision, /compare.
 
-**Teacher says:**
+**Practise and challenge:** /quizme, /mcq, /worksheet, /exam, /checkanswer, /challenge.
 
-"Day 2-la nee eggshells plants-ku useful-aa irukkalam-nu idea sonna. Adhu nalla curiosity. Aana oru idea irundhaa adhu work aagum-nu immediately assume panna koodadhu. First problem enna-nu observe pannanum. Appuram different solutions yosikkanum."
+Explain that these are suggested prompt starters, not official ChatGPT commands. They are words typed as part of a normal prompt.
 
-**Task 1: Observe before acting**  
-Correct choice: **B — Observe the soil and ask the teacher about the watering routine.**
+Expected shortcut detective answers:
+- One question at a time: **/quizme (Option A)**.
+- Colourful notebook notes: **/sketch (Option B)**.
 
-Explain:
+### Part C — Practical ChatGPT workflow
 
-"Problem solve panna first information collect pannanum. Plants dry-aa irukku-nu paathuttu immediately extra water pour panna koodadhu. First reason enna-nu understand pannanum."
+Use a topic from her current Class 6 textbook; Photosynthesis is the sample topic.
 
-**Task 2: Three ideas**  
-Ask her to write three possible, safe and low-cost ideas.
+1. Select a shortcut such as /teachme and build the prompt.
+2. Copy it and open ChatGPT with the teacher's approved session.
+3. Paste the prompt and ask for a simple explanation.
+4. Ask for one real-life example.
+5. Try /sketch, /mindmap or /comic for a visual learning resource.
+6. Try /quizme and answer one question at a time.
+7. Use /checkanswer if she makes a mistake.
+8. Compare one important fact with the textbook.
 
-Possible examples only after she tries:
-- Prepare a watering rota with teacher permission.
-- Reuse a clean container as a plant-label holder.
-- Ask the teacher whether the plants need shade or a different care schedule.
-- Make a simple garden observation chart.
+Ask: "Endha explanation unakku useful-aa irundhudhu?" and "Book-la check panna fact edhu?"
 
-Do not present an unverified gardening treatment as a fact.
+### Part D — All-in-one learning prompt
 
-**Task 3: Choose a practical safe plan**  
-Correct choice: **C — Make a watering rota with teacher permission and check the plants each day.**
+Let her select **Build the all-in-one learning prompt**. It includes:
+1. Explain the concept in easy words.
+2. Give a real-life example.
+3. Highlight important keywords.
+4. Create a colourful notebook-style sketch.
+5. Give five practice questions.
+6. Share one memory trick.
+7. Check understanding before moving to the next concept.
 
-Ask:
-- "Why is this practical?"
-- "How would we know if the plan is helping?"
-- "What should we never do without an adult?"
+Let her paste the prompt and interact with ChatGPT. Do not mark it complete because a prompt was merely generated. The teacher should observe the actual try and discuss one result.
 
-Expected safety reminder: no sharp tools or unknown garden chemicals without adult supervision.
+**Safety:** Do not upload personal photos or enter private information. Use a generic school topic and teacher-supervised access.
 
-**Teacher observation:** Did she produce more than one idea? Did she think of safety and available resources? Can she explain why her chosen plan might work? Does she consider checking the result?
+## Mission 6 — Rayan's Brain Puzzle Arena
+**95–110 min · Maths & Logical Reasoning**
 
-### Mission 5 — The Smart Digital Explorer
-**78–98 min · Digital Literacy & AI**
+Say: "Maths-na calculation mattum illa. Pattern kandupidikkaradhu, clue use panradhu, equal-aa share panradhu, budget plan panradhu ellame Maths. Speed mukkiyam illa. Un thinking epdi work aagudhu-nu paapom."
 
-This retains the useful ChatGPT learning but places it within the six-skill adventure.
+| Puzzle | Correct answer | Teaching method |
+|---|---|---|
+| 4, 7, 10, 13, ? | 16 (C) | Add 3 each time. |
+| Circle, Square, Circle, Square, ? | Circle (A) | Alternating shapes. |
+| 18 stickers shared by 3 children | 6 each (B) | 18 ÷ 3. Use a drawing or counters. |
+| Even, greater than 10, less than 15, divisible by 3 | 12 (C) | Check each clue. |
+| ₹50 budget; notebook ₹20; pencil ₹10 | ₹20 left (C) | ₹20 + ₹10 = ₹30, then ₹50 − ₹30. |
+| Maze route to treasure | Down, right, right (B) | Trace each move; avoid the blocked square. |
 
-**Teacher says:**
-
-"ChatGPT namakku explain pannalam, practice questions kudukkalam, picture or story create panna help pannalam. Aana adhu kudukkura answer ellame correct-nu nambakoodadhu. Smart user-na safe-aa use pannuvom, check pannuvom, namma own thinking use pannuvom."
-
-**Task 1: Private information**  
-Correct choice: **B — Do not share; close the message and tell a trusted adult.**
-
-Passwords, OTPs, home addresses, private phone numbers and school logins must never be entered into unknown tools or shared with strangers.
-
-**Task 2: Verify an AI claim**  
-Correct choice: **C — Check a trusted source or ask the teacher.**
-
-Explain: "AI confident-aa pesinaalum mistake irukkalam. Textbook, teacher or trusted source compare pannradhu important."
-
-**Task 3: AI-generated picture**  
-Correct choice: **B — It may be an AI-created illustration; check real evidence.**
-
-Explain that an AI-generated picture is not evidence that the event actually happened.
-
-**Task 4: Build a learning prompt**  
-Help her choose:
-- Topic: a school topic or the rose plant.
-- Format: labelled diagram, mind map, four-panel comic or flashcards.
-- Goal: simple explanation, one-question-at-a-time quiz or real-life example.
-
-Teach the prompt recipe:
-
-**Role + Topic + Class + Format + Learning goal + Safety / verification reminder.**
-
-Example:
-
-"Act as a friendly Class 6 learning guide. Explain the water cycle in simple English. Use a labelled diagram, give one everyday example and ask me two questions one at a time. Do not do my homework for me. Remind me to check important facts with my textbook or teacher."
-
-Prompt starters such as /sketch, /mindmap, /comic and /quizme are ideas she can type into a normal prompt. They are not special official commands.
-
-Ask her to copy the prompt into teacher-supervised ChatGPT access and review the output with you. She should explain the result in her own words.
-
-**Teacher observation:** Did she protect private information? Did she understand why AI claims need checking? Can she build a prompt with a clear topic and goal? Can she explain that an AI image may be imaginary?
-
-### Mission 6 — The Brain Puzzle Arena
-**98–116 min · Maths & Logical Reasoning**
-
-This is a low-pressure reasoning session, not a speed-maths test. Let her look at the pattern, think aloud and use a hint if needed.
-
-**Teacher says:**
-
-"Maths-na calculation mattum illa. Pattern kandupidikkaradhu, equal-aa share panradhu, clues use pannradhu ellame Maths and logical thinking dhaan. Speed mukkiyam illa. Un thinking epdi work aagudhu-nu namakku puriyanum."
-
-**Puzzle 1: Number pattern**  
-Sequence: 4, 7, 10, 13, ?  
-Correct answer: **16 (Option C).**  
-Explanation: Each number increases by 3. Ask: "13-kku 3 add panna enna varum?"
-
-**Puzzle 2: Shape pattern**  
-Sequence: Circle, Square, Circle, Square, ?  
-Correct answer: **Circle (Option A).**  
-Explanation: The shapes alternate. Ask her to say the sequence aloud.
-
-**Puzzle 3: Equal sharing**  
-18 stickers shared equally among 3 children.  
-Correct answer: **6 each (Option B).**  
-Use a drawing or 18 counters if needed. Explain that equal sharing is division.
-
-**Puzzle 4: Mystery number**  
-Clues: even number, greater than 10, less than 15 and divisible by 3.  
-Correct answer: **12 (Option C).**  
-Ask her to list the possible numbers and check each clue one by one.
-
-**Puzzle 5: School fair budget**  
-Budget ₹50; notebook ₹20; pencil ₹10.  
-Correct answer: **₹20 remaining (Option C).**
-- ₹20 + ₹10 = ₹30 spent.
-- ₹50 − ₹30 = ₹20 remaining.
-
-**Maths assessment rule:** Keep the first answer recorded. If she uses a hint, record it. If she answers correctly after support, do not change the first-attempt record. Ask her to explain the rule or method, not only state the answer.
+Keep the first answer. If she uses a hint, record it. A correct retry must not replace the first attempt. Ask her to explain one pattern, one sharing method and the maze route.
 
 ---
 
-## 6. Final skill check and teacher ratings
-**116–120 min · All six skills**
+## 6. Final six-skill observation and report
+**110–120 min**
 
-Open the Learning Skill Check after all six missions. Choose one observation for each skill:
+Review all six skill cards with the student.
 
-| Rating | Meaning |
+| Rating | Use when |
 |---|---|
-| Not observed yet | There is not enough evidence to rate the skill. |
-| Needs more support | The student needed modelling, repeated hints or substantial help. |
-| Developing with some help | The student completed parts of the task with prompts or a small amount of help. |
-| Independent | The student completed and explained the task without a hint or model. |
+| Not observed yet | There is not enough evidence. |
+| Needs more support | Modelling, repeated hints or substantial help was needed. |
+| Developing with some help | The task was completed with prompts or some support. |
+| Independent | The student completed and explained the task independently. |
 
-Evidence to consider:
+Evidence:
+1. **Confidence & Communication:** respectful responses, listening and original spoken sentence.
+2. **Spoken English:** sentence builder, everyday dialogue and spoken original sentences.
+3. **Public Speaking:** actual 30-second delivery, not just a written plan.
+4. **Creative Thinking:** three different ideas, design within constraints, testing and improvement.
+5. **Digital Literacy & AI:** private-information safety, prompt selected, actual ChatGPT use, learning reflection and one verified fact.
+6. **Maths & Logical Reasoning:** first attempts on all six puzzles, hint usage and explanation.
 
-1. **Confidence & Communication:** Respectful response, listening and an original welcome sentence.
-2. **Spoken English:** Correct word order, natural reply and two original English sentences.
-3. **Public Speaking:** A structured 30-second talk delivered aloud.
-4. **Creative Thinking:** At least two different ideas, a safe practical choice and a reason.
-5. **Digital Literacy & AI:** Safe handling of private information, fact verification, AI-image judgement and a useful prompt.
-6. **Maths & Logical Reasoning:** First attempts on all five puzzles, hint usage and the student's explanation.
+Ask: "Which mission did you enjoy most?", "Which one was difficult?", "What did you do when you did not know an answer?" and "Which skill do you want to practise next?"
 
-Ask:
-- "Which mission did you enjoy the most?"
-- "Which skill do you want to improve next?"
-- "What did you do when you did not know an answer?"
+**Closing dialogue:**
 
-### Closing dialogue
+"Anicha, innikki nee six different skills try pannirukka. Ella skill-um ore naal-la perfect aaganum-nu illa. Nee yosichu try pannina, help venumna hint use pannina, un answer explain panna try pannina. Adhu dhaan real learning. Super work!"
 
-"Anicha, innikki nee six different skills try pannirukka. Ella skill-um ore naal-la perfect aaganum-nu illa. Important enna-na, nee first try pannina, hint venumna use pannina, un thinking explain panna try pannina. Adhu dhaan real learning. Super work!"
+## 7. Report and save process
 
----
-
-## 7. Report handling
-
-At the final report screen:
-
+At the final report:
 1. Review all six skill levels with the student.
-2. Confirm that Public Speaking was actually observed if marking it Independent.
-3. Use **Share via WhatsApp** for a short teacher summary. The sender must review and press Send.
-4. Use **Download / Print PDF** for the detailed report.
-5. Use **Download JSON** as the structured backup.
-6. Use **Save Progress** if the session needs to be resumed on the same browser/device.
+2. Confirm actual spoken delivery before rating Spoken English or Public Speaking Independent.
+3. Confirm the student tried the ChatGPT prompt with the teacher before rating Digital Literacy Independent.
+4. **Share via WhatsApp:** opens a prepared summary; review and press Send.
+5. **Download / Print PDF:** opens a print view; choose Save as PDF in the browser.
+6. **Download JSON:** saves a detailed backup with answers, first attempts, retry history, hints, student responses and teacher observations.
+7. **Save Progress:** saves to the current browser/device only. It does not sync across devices or send answers to a server.
 
-Progress is stored in the current browser. It does not automatically synchronise to another device. Do not say a report has been sent until the WhatsApp sender presses Send.
+Do not say a report has been sent until the sender presses Send in WhatsApp.
 
-## 8. After-class teacher follow-up
+## 8. Planning Day 4 from the report
 
-Use the report to choose the next lesson:
-- If communication is independent, give her a leadership or peer-support activity next.
-- If Spoken English is developing, use short everyday dialogue and read-aloud practice.
-- If Public Speaking is not observed, schedule a real 30–45 second spoken presentation.
-- If Creative Thinking is developing, use another open-ended design challenge.
-- If Digital Literacy is independent, introduce source comparison and responsible content creation.
-- If Maths needs support, return to the exact concept where first attempts showed difficulty. Use counters, drawings and visual examples before abstract calculations.
+- Communication needs support → another short role-play with listening and response.
+- Spoken English developing → three everyday dialogues and short read-aloud practice.
+- Public Speaking not observed → a real 30–45 second talk.
+- Creative Thinking needs support → another open-ended design challenge with different constraints.
+- Digital Literacy needs support → repeat one ChatGPT workflow with a new textbook topic, not all 26 shortcuts.
+- Maths needs support → choose the exact puzzle concept with a weak first attempt and teach it with drawings or counters before abstract calculations.
 
-**The next class should be based on evidence from the six skill checks, not only the total number of correct answers.**
+**Use the evidence, not just the total score, to decide the next lesson.**
