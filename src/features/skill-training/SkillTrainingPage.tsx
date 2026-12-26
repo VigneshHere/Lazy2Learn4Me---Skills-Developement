@@ -41,9 +41,7 @@ export function SkillTrainingPage() {
             <Badge tone="teal">Skill Training Dashboard</Badge>
             <h1>Unga Skill Training Map</h1>
             <p className={styles.subtitle}>
-              Day 1-la strengths discover pannalam. Day 2-la foundational skills practice pannalam.
-              Day 3-la confidence, spoken English, public speaking, creative thinking, digital AI skills and Maths logic ellathayum fun challenges moolama practice pannalam.
-              Open-a irukkura class-ai select panni continue pannunga!
+              Day 1-la skills discover pannalam. Day 2-la foundations practice pannalam. Day 3-la six skills explore pannalam. Day 4-la unga own cartoon YouTube creator project build pannalam. Open-a irukkura class-ai select panni continue pannunga!
             </p>
           </motion.div>
           <ProgressSummary
@@ -59,15 +57,15 @@ export function SkillTrainingPage() {
           eyebrow="Your Learning Journey"
           eyebrowTone="amber"
           title="Choose Your Class Day"
-          subtitle="Class 01, Class 02 and Class 03 are available now. Day 3 is a six-skill adventure with cartoon-led challenges, hints and a full teacher skill check."
+          subtitle="Class 01 to Class 04 are available now. Choose a day and continue your learning journey."
         />
         <div className={styles.dayThreeSpotlight}>
           <div className={styles.dayThreeCopy}>
-            <Badge tone="amber"><Sparkles size={13} /> New lesson · Class 03</Badge>
-            <h3>Alya's Superpower Adventure</h3>
-            <p>Six connected skill missions: communication, Spoken English, public speaking, creative thinking, digital &amp; AI literacy, and Maths &amp; logical reasoning. Real cartoon characters guide every challenge.</p>
+            <Badge tone="amber"><Sparkles size={13} /> New lesson · Class 04</Badge>
+            <h3>My First Creator Studio</h3>
+            <p>Build an original cartoon channel from scratch: audience, logo, banner, character, storyline, Gemini video prompts and YouTube publishing pack. All six skills work together.</p>
           </div>
-          <Link className={styles.dayThreeButton} to="/skill-training/class-03">Start Day 3 Adventure &amp; Skill Check <ArrowRight size={17} /></Link>
+          <Link className={styles.dayThreeButton} to="/skill-training/class-04">Open My First Creator Studio <ArrowRight size={17} /></Link>
         </div>
         <div className={styles.classesLayout}>
           {activeClasses.map((academyClass, index) => (

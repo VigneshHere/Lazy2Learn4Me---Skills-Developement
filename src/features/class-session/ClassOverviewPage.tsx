@@ -4,6 +4,7 @@ import { Button } from '../../components/ui/Button';
 import { getClassBySlug } from '../../data/classes';
 import { useDocumentTitle } from '../../hooks/useDocumentTitle';
 import { DayOneDemo } from './DayOneDemo';
+import { DayFourCreatorStudio } from './DayFourCreatorStudio';
 import styles from './ClassOverviewPage.module.scss';
 
 export function ClassOverviewPage() {
@@ -21,6 +22,7 @@ export function ClassOverviewPage() {
   }
 
   if (academyClass.slug === 'class-01') return <DayOneDemo />;
+  if (academyClass.slug === 'class-04') return <DayFourCreatorStudio />;
   if (academyClass.slug === 'class-02' || academyClass.slug === 'class-03') {
     return (
       <div className={styles.dayTwoWrap}>
