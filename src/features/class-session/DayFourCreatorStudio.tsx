@@ -810,4 +810,4 @@ export function DayFourCreatorStudio() {
       {renderActivity()}
     </StudentLessonLayout>
   );
-}}
+}
