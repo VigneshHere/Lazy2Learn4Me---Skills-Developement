@@ -47,6 +47,7 @@ const steps: Step[] = [
   {id:'storyIdeas',mission:4,skill:'CREATIVE THINKING & PROBLEM-SOLVING',title:'Three-story idea challenge',time:'3 min',character:'rayan',partner:'alya',scene:'storybook',instruction:'Imagine: your character discovers a mysterious box in a school garden. Invent three different stories about what might happen next. Do not use the first idea three times.'},
   {id:'storyChoice',mission:4,skill:'CREATIVE THINKING & PROBLEM-SOLVING',title:'Choose a story and solve its problem',time:'3 min',character:'alya',partner:'rayan',scene:'storybook',instruction:'Choose your favourite idea. Describe the problem, what happens when the first attempt fails, the clever solution and one thing the viewer can learn.'},
   {id:'storyboard',mission:4,skill:'CREATIVE THINKING & PROBLEM-SOLVING',title:'Build your six-scene storyboard',time:'3 min',character:'rayan',partner:'alya',scene:'storybook',instruction:'Turn your story into six short scenes: character introduction, discovery, problem, investigation, solution and final takeaway. One clear action in each scene is enough.'},
+  {id:'break',mission:0,skill:'SHORT BREAK',title:'Five-minute screen break',time:'5 min',character:'alya',partner:'rayan',scene:'finish',instruction:'Take a real break away from the screen. Stand up, stretch gently, relax your eyes and have some water. Come back when your five-minute break is over.'},
   {id:'channelIdentity',mission:5,skill:'DIGITAL SKILLS · CHANNEL BRAND',title:'Choose your channel identity',time:'5 min',character:'alya',partner:'rayan',scene:'creator',instruction:'Choose a channel name, a short tagline and a simple description. A clear identity helps viewers understand what your channel offers.'},
   {id:'logo',mission:5,skill:'DIGITAL SKILLS · LOGO DESIGN',title:'Create your channel logo',time:'5 min',character:'rayan',partner:'alya',scene:'creator',instruction:'Use ChatGPT with an adult-approved account to create an original mascot logo. Keep it simple enough to recognise as a small profile picture. You can attach the downloaded image to your project here.'},
   {id:'banner',mission:5,skill:'DIGITAL SKILLS · CHANNEL BANNER',title:'Design your YouTube banner',time:'5 min',character:'alya',partner:'rayan',scene:'creator',instruction:'Create a wide banner that matches your logo. YouTube recommends a 2560 × 1440 pixel banner; keep the important name and tagline near the centre so they remain visible on different screens.'},
@@ -63,7 +64,6 @@ const steps: Step[] = [
 ];
 
 const missionNames = ['Welcome','Confidence & Communication','Spoken English','Public Speaking','Creative Thinking','Digital Skills','Maths & Logical Reasoning'];
-const imageFor = (character: Character) => import.meta.env.BASE_URL + 'assets/' + character + '.webp';
 const promptIntro = 'Act as a friendly creative mentor for a Class 6 beginner. Keep the task age-appropriate, explain one step at a time, encourage original ideas, do not do all the thinking for the student, and never ask for personal information. ';
 const escapeHtml = (value: string) => value.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
 
@@ -268,6 +268,7 @@ export function DayFourCreatorStudio() {
     const ch = state.choices;
     switch(activeStep.id) {
       case 'welcome': return true;
+      case 'break': return true;
       case 'audience': return Boolean(ch.audience);
       case 'channelExplain': return (f.channelExplanation || '').trim().length >= 20;
       case 'viewerFeedback': return ch.viewerFeedback === 'ask';
@@ -480,13 +481,12 @@ export function DayFourCreatorStudio() {
     win.document.close();
   };
 
-  const promptForLogo = makeLogoPrompt(state.fields.channelName,state.fields.channelTagline,state.fields.characterName,state.fields.brandColours);
-  const promptForBanner = makeBannerPrompt(state.fields.channelName,state.fields.channelTagline,state.fields.channelAbout);
-  const promptForChannel = makeChannelPrompt(state.fields.channelName,state.fields.channelTagline,state.choices.audience,state.fields.channelAbout || state.fields.channelExplanation);
+  const promptForLogo = makeLogoPrompt(state.fields.channelName || '',state.fields.channelTagline || '',state.fields.characterName || '',state.fields.brandColours || '');
+  const promptForBanner = makeBannerPrompt(state.fields.channelName || '',state.fields.channelTagline || '',state.fields.channelAbout || '');
+  const promptForChannel = makeChannelPrompt(state.fields.channelName || '',state.fields.channelTagline || '',state.choices.audience || '',state.fields.channelAbout || state.fields.channelExplanation || '');
   const promptForScript = makeScriptPrompt(state.fields);
   const promptForScenes = Array.from({length:6},(_,i)=>makeScenePrompt(state.fields,i)).join('\n\n--- NEXT SCENE ---\n\n');
   const promptForSeo = makeSeoPrompt(state.fields);
-  const characterName = state.fields.characterName || 'your original character';
 
   const field = (id: string, label: string, placeholder: string, rows = 3) => (
     <label className={styles.field} htmlFor={id}>
@@ -533,11 +533,11 @@ export function DayFourCreatorStudio() {
       case 'audience':
         return <div className={styles.activityBody}>
           <div className={styles.optionGrid}>
-            {[
+            {([
               ['young-learners','Children who enjoy cartoons and fun stories','Story adventures and playful characters'],
               ['students','Students who want school topics explained','Simple learning, examples and visual notes'],
               ['curious','Curious viewers who love facts and mysteries','Interesting questions and discoveries'],
-            ].map(([value,title,description])=><button key={value} type="button" className={currentChoice('audience')===value?styles.selectedOption:styles.option} onClick={()=>{setChoice('audience',value);answerKey('audienceLabel',title);}}><b>{title}</b><small>{description}</small></button>)}
+            ] as const).map(([value,title,description])=><button key={value} type="button" className={currentChoice('audience')===value?styles.selectedOption:styles.option} onClick={()=>{setChoice('audience',value);answerKey('audienceLabel',title);}}><b>{title}</b><small>{description}</small></button>)}
           </div>
           <p className={styles.studentTip}>Choose the audience you would genuinely enjoy making videos for. You can change this idea later.</p>
         </div>;
@@ -585,7 +585,7 @@ export function DayFourCreatorStudio() {
       case 'pitchPractice':
         return <div className={styles.activityBody}>
           <div className={styles.timerCard}><strong>{String(Math.floor(speechSeconds/60)).padStart(2,'0')}:{String(speechSeconds%60).padStart(2,'0')}</strong><span>30-second practice timer</span></div>
-          <div className={styles.timerActions}><button type="button" className={styles.primaryButton} onClick={startSpeechTimer}><Play size={16}/> Start speaking</button><button type="button" className={styles.secondaryButton} onClick={stopSpeechTimer}><Pause size={16}/> Stop</button></div>
+          <div className={styles.timerActions}><button type="button" className={styles.primaryButton} onClick={startSpeechTimer}><Play size={16}/> {speechRunning?'Restart speaking timer':'Start speaking'}</button><button type="button" className={styles.secondaryButton} onClick={stopSpeechTimer}><Pause size={16}/> Stop</button></div>
           {checkbox('pitchPractised','I presented my channel pitch aloud.')}
           <p className={styles.studentTip}>Try to speak clearly and finish your main idea. It is okay if you need another attempt.</p>
         </div>;
@@ -746,6 +746,11 @@ export function DayFourCreatorStudio() {
           {currentChoice('mathsVotes')==='b'&&<p className={styles.successNote}><CheckCircle2 size={17}/> 12 is the highest. 12 − 8 = 4 votes more.</p>}
           {currentChoice('mathsVotes')&&currentChoice('mathsVotes')!=='b'&&<p className={styles.tryNote}>Check the highest bar first. Then subtract Thumbnail A's votes.</p>}
         </div>;
+      case 'break':
+        return <div className={styles.activityBody}>
+          <div className={styles.practiceCard}><Sparkles size={28}/><b>Pause and recharge!</b><p>Five minutes away from the screen will help you return with fresh ideas. Stretch gently, relax your eyes and take a drink of water. You do not need to finish anything during this break.</p></div>
+          <p className={styles.studentTip}>When your five-minute break is complete, press Continue to enter the Creator Studio.</p>
+        </div>;
       case 'portfolio':
         return <div className={styles.portfolioSummary}>
           <div className={styles.portfolioItem}><b>Channel</b><span>{currentAnswer('channelName')||'Your channel idea'}</span></div>
@@ -773,7 +778,7 @@ export function DayFourCreatorStudio() {
       partner={activeStep.partner}
       sceneTone={activeStep.scene}
       duration={activeStep.time}
-      missionLabel={activeStep.mission===0?'YOUR CREATOR ADVENTURE':'MISSION '+activeStep.mission+' OF 6 · '+activeStep.skill}
+      missionLabel={activeStep.id==='break'?'SHORT BREAK':activeStep.mission===0?'YOUR CREATOR ADVENTURE':'MISSION '+activeStep.mission+' OF 6 · '+activeStep.skill}
       progressPercent={percent}
       activityNumber={activeIndex+1}
       totalActivities={steps.length}
