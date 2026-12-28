@@ -1,0 +1,56 @@
+.badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.34rem 0.82rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-display);
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0.015em;
+  border: 1.5px solid transparent;
+  width: fit-content;
+}
+
+.neutral {
+  background: #F7F0E4;
+  color: var(--color-ink-secondary);
+  border-color: rgba(36, 67, 56, 0.12);
+}
+
+.teal {
+  background: var(--color-teal-100);
+  color: var(--color-teal-800);
+  border-color: rgba(30, 89, 72, 0.2);
+}
+
+.amber {
+  background: var(--color-mango-100);
+  color: var(--color-mango-700);
+  border-color: rgba(229, 169, 61, 0.25);
+}
+
+.coral {
+  background: var(--color-coral-100);
+  color: var(--color-coral-600);
+  border-color: rgba(201, 109, 84, 0.18);
+}
+
+.sky {
+  background: var(--color-sky-100);
+  color: var(--color-sky-700);
+  border-color: rgba(75, 113, 70, 0.2);
+}
+
+.violet {
+  background: var(--color-violet-100);
+  color: var(--color-violet-600);
+  border-color: rgba(142, 125, 75, 0.2);
+}
+
+.emerald {
+  background: var(--color-emerald-100);
+  color: var(--color-emerald-600);
+  border-color: rgba(75, 113, 70, 0.2);
+}

@@ -1,0 +1,30 @@
+@use '../../styles/mixins' as *;
+
+.page { @include container; padding-top: var(--space-10); padding-bottom: var(--space-16); }
+.hero {
+  padding: clamp(1.4rem, 4vw, 2.7rem);
+  border-radius: var(--radius-xl);
+  background: linear-gradient(135deg, var(--color-forest), var(--color-forest-deep));
+  color: #fff8e9;
+  box-shadow: var(--shadow-card);
+  h1 { color: #fff8e9; font: 700 clamp(2rem, 4vw, 3.2rem)/1.08 var(--font-display); margin: 1rem 0 0.6rem; }
+  p { color: #e4eadb; max-width: 640px; line-height: 1.65; }
+  > strong { display: block; margin-top: 0.55rem; font-size: 0.9rem; color: #f5d58b; }
+}
+.progressTrack { height: 10px; margin-top: 1.3rem; border-radius: 99px; overflow: hidden; background: rgba(255,255,255,.2); span { display:block;height:100%;border-radius:inherit;background:var(--color-marigold);transition:width .3s ease; } }
+.list { margin-top: var(--space-10); }
+.sectionHead { display:flex;justify-content:space-between;align-items:end;gap:1rem;margin-bottom:1rem;
+  span { color:var(--color-leaf-700);font-size:.72rem;font-weight:900;letter-spacing:.12em; }
+  h2 { color:var(--color-forest-deep);font:700 1.65rem var(--font-display);margin-top:.25rem; }
+  a { display:inline-flex;align-items:center;gap:.4rem;color:var(--color-forest);font-weight:800;font-size:.88rem; }
+}
+.item { display:flex;align-items:center;gap:1rem;padding:1.15rem 1.25rem;border:1px solid var(--color-border-subtle);border-radius:var(--radius-lg);background:var(--color-surface);margin:.7rem 0;box-shadow:var(--shadow-soft); }
+.statusIcon { color:var(--color-forest);flex-shrink:0;svg{width:23px;height:23px;} }
+.itemCopy { flex:1;min-width:0;
+  > span { display:block;color:var(--color-ink-muted);font-size:.7rem;font-weight:900;letter-spacing:.06em;text-transform:uppercase; }
+  h3 { color:var(--color-forest-deep);font:700 1.1rem var(--font-display);margin:.2rem 0; }
+  p { color:var(--color-ink-secondary);font-size:.88rem;line-height:1.5; }
+}
+.action { display:inline-flex;align-items:center;gap:.35rem;color:var(--color-forest);font-size:.82rem;font-weight:900;white-space:nowrap; }
+.note { margin-top:1rem;color:var(--color-ink-muted);font-size:.82rem;line-height:1.55; }
+@media(max-width:640px){.sectionHead{align-items:start;flex-direction:column}.item{align-items:flex-start;flex-wrap:wrap}.itemCopy{flex-basis:calc(100% - 45px)}.itemCopy p{font-size:.82rem}.action{margin-left:39px}}

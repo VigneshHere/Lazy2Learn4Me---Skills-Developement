@@ -1,0 +1,58 @@
+@use '../../styles/mixins' as *;
+
+.backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: var(--z-modal);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-5);
+  background: rgba(15, 23, 42, 0.48);
+  backdrop-filter: blur(6px);
+}
+
+.dialog {
+  position: relative;
+  width: 100%;
+  max-width: 520px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background: linear-gradient(170deg, #ffffff 0%, #fffaf2 100%);
+  border: 2px solid var(--color-mango-100);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-float);
+  padding: var(--space-6);
+
+  @include md {
+    padding: var(--space-8);
+  }
+}
+
+.closeBtn {
+  position: absolute;
+  top: var(--space-4);
+  right: var(--space-4);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: #f1f5f9;
+  color: var(--color-ink-secondary);
+  transition: background-color var(--duration-fast) ease, color var(--duration-fast) ease,
+    transform var(--duration-fast) var(--ease-bounce);
+  @include focus-ring;
+
+  &:hover {
+    background: var(--color-coral-100);
+    color: var(--color-coral-600);
+    transform: rotate(90deg);
+  }
+}
+
+.title {
+  padding-right: var(--space-8);
+  margin-bottom: var(--space-3);
+}

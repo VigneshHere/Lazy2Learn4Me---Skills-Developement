@@ -1,0 +1,130 @@
+.linear {
+  display: flex;
+  flex-direction: column;
+  gap: 0.42rem;
+  width: 100%;
+}
+
+.metaRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-3);
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--color-ink-secondary);
+}
+
+.percent {
+  font-family: var(--font-display);
+  color: var(--color-ink);
+}
+
+.track {
+  position: relative;
+  height: 11px;
+  width: 100%;
+  border-radius: var(--radius-pill);
+  background: rgba(30, 41, 59, 0.08);
+  overflow: hidden;
+  box-shadow: inset 0 2px 4px rgba(30, 41, 59, 0.08);
+}
+
+.fill {
+  height: 100%;
+  border-radius: var(--radius-pill);
+  transition: width 500ms var(--ease-storybook);
+  min-width: 0;
+}
+
+.fill-teal {
+  background: linear-gradient(90deg, var(--color-teal-400), var(--color-teal-600));
+}
+
+.fill-coral {
+  background: linear-gradient(90deg, var(--color-coral-300), var(--color-coral-500));
+}
+
+.fill-sky {
+  background: linear-gradient(90deg, var(--color-sky-300), var(--color-sky-600));
+}
+
+.fill-amber {
+  background: linear-gradient(90deg, var(--color-mango-300), var(--color-mango-600));
+}
+
+.fill-violet {
+  background: linear-gradient(90deg, var(--color-violet-300), var(--color-violet-600));
+}
+
+.fill-emerald {
+  background: linear-gradient(90deg, var(--color-emerald-300), var(--color-emerald-600));
+}
+
+.ringWrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.ringSvg {
+  transform: rotate(-90deg);
+}
+
+.ringTrack {
+  stroke: rgba(30, 41, 59, 0.09);
+}
+
+.ringProgress {
+  transition: stroke-dashoffset 600ms var(--ease-storybook);
+}
+
+.ring-teal {
+  stroke: var(--color-teal-600);
+}
+
+.ring-coral {
+  stroke: var(--color-coral-500);
+}
+
+.ring-sky {
+  stroke: var(--color-sky-600);
+}
+
+.ring-amber {
+  stroke: var(--color-mango-500);
+}
+
+.ring-violet {
+  stroke: var(--color-violet-600);
+}
+
+.ring-emerald {
+  stroke: var(--color-emerald-600);
+}
+
+.ringCenter {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-display);
+  font-weight: 700;
+  color: var(--color-ink);
+  line-height: 1;
+}
+
+.ringValue {
+  font-size: 1.15rem;
+}
+
+.ringLabel {
+  font-size: 0.65rem;
+  font-weight: 600;
+  color: var(--color-ink-muted);
+  margin-top: 0.15rem;
+}

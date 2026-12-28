@@ -1,0 +1,89 @@
+// =============================================================================
+// Responsive Breakpoints & Reusable Storybook Mixins
+// =============================================================================
+
+$bp-sm: 640px;
+$bp-md: 768px;
+$bp-lg: 1024px;
+$bp-xl: 1200px;
+
+@mixin sm {
+  @media (min-width: $bp-sm) {
+    @content;
+  }
+}
+
+@mixin md {
+  @media (min-width: $bp-md) {
+    @content;
+  }
+}
+
+@mixin lg {
+  @media (min-width: $bp-lg) {
+    @content;
+  }
+}
+
+@mixin xl {
+  @media (min-width: $bp-xl) {
+    @content;
+  }
+}
+
+@mixin container($max: var(--container-max)) {
+  width: 100%;
+  max-width: $max;
+  margin-inline: auto;
+  padding-inline: var(--space-5);
+
+  @include md {
+    padding-inline: var(--space-8);
+  }
+}
+
+@mixin focus-ring($color: var(--color-teal-500)) {
+  outline: none;
+
+  &:focus-visible {
+    outline: 3px solid $color;
+    outline-offset: 3px;
+  }
+}
+
+@mixin storybook-card($radius: var(--radius-lg)) {
+  background: var(--color-surface);
+  border: 1.5px solid var(--color-border-subtle);
+  border-radius: $radius;
+  box-shadow: var(--shadow-card);
+}
+
+@mixin tactile-press($shadow-color, $lip: 5px) {
+  box-shadow: 0 $lip 0 $shadow-color, 0 #{($lip + 7px)} 20px -6px rgba(30, 41, 59, 0.2);
+  transform: translateY(0);
+  transition: transform var(--duration-fast) var(--ease-bounce),
+    box-shadow var(--duration-fast) var(--ease-bounce),
+    background-color var(--duration-fast) ease;
+
+  &:hover:not(:disabled) {
+    transform: translateY(-2px);
+    box-shadow: 0 #{($lip + 2px)} 0 $shadow-color, 0 #{($lip + 11px)} 24px -6px rgba(30, 41, 59, 0.24);
+  }
+
+  &:active:not(:disabled) {
+    transform: translateY(#{($lip - 1px)});
+    box-shadow: 0 1px 0 $shadow-color, 0 3px 8px -2px rgba(30, 41, 59, 0.16);
+  }
+}
+
+@mixin visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}

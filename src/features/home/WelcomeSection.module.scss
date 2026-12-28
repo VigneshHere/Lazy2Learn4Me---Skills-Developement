@@ -1,0 +1,17 @@
+.castWrap {
+  margin-top: var(--space-10);
+}
+
+.noteBanner {
+  margin-top: var(--space-6);
+  padding: var(--space-3) var(--space-5);
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.85);
+  border: 1.5px dashed var(--color-border-strong);
+  font-size: 0.86rem;
+  font-weight: 700;
+  color: var(--color-ink-muted);
+  text-align: center;
+  width: fit-content;
+  margin-inline: auto;
+}

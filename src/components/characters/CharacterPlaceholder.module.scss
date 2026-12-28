@@ -1,0 +1,197 @@
+@use '../../styles/mixins' as *;
+
+.placeholderCard {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--space-5);
+  border-radius: var(--radius-xl);
+  border: 2px solid transparent;
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  transition: transform var(--duration-base) var(--ease-storybook),
+    box-shadow var(--duration-base) var(--ease-storybook);
+
+  &:hover {
+    transform: translateY(-6px);
+    box-shadow: var(--shadow-float);
+  }
+}
+
+.compact {
+  padding: var(--space-4);
+  border-radius: var(--radius-lg);
+}
+
+.featured {
+  padding: var(--space-6);
+  @include md {
+    transform: translateY(-12px);
+    &:hover {
+      transform: translateY(-18px);
+    }
+  }
+}
+
+.coral {
+  background: linear-gradient(165deg, #ffffff 0%, #fff0f3 65%, #ffe0e6 100%);
+  border-color: #fecdd3;
+  --char-accent: #e11d48;
+  --char-accent-soft: #ffe4e6;
+  --char-orb-a: #fda4af;
+  --char-orb-b: #fb7185;
+}
+
+.sky {
+  background: linear-gradient(165deg, #ffffff 0%, #eef7ff 65%, #dbeafe 100%);
+  border-color: #bfdbfe;
+  --char-accent: #2563eb;
+  --char-accent-soft: #dbeafe;
+  --char-orb-a: #93c5fd;
+  --char-orb-b: #3b82f6;
+}
+
+.amber {
+  background: linear-gradient(165deg, #ffffff 0%, #fff9eb 60%, #fef3c7 100%);
+  border-color: #fde68a;
+  --char-accent: #b45309;
+  --char-accent-soft: #fef3c7;
+  --char-orb-a: #fcd34d;
+  --char-orb-b: #f59e0b;
+}
+
+.stage {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 118px;
+  height: 118px;
+  margin-bottom: var(--space-4);
+  border-radius: 34% 66% 58% 42% / 44% 38% 62% 56%;
+  background: radial-gradient(circle at 30% 25%, #ffffff 0%, var(--char-orb-a) 55%, var(--char-orb-b) 100%);
+  box-shadow: 0 14px 26px -10px color-mix(in srgb, var(--char-accent) 42%, transparent),
+    inset 0 3px 10px rgba(255, 255, 255, 0.72);
+  border: 3px dashed rgba(255, 255, 255, 0.85);
+}
+
+.featured .stage {
+  width: 136px;
+  height: 136px;
+}
+
+.compact .stage {
+  width: 82px;
+  height: 82px;
+  margin-bottom: var(--space-3);
+}
+
+.officialImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: inherit;
+}
+
+.avatarGlyph {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.2rem;
+  color: #ffffff;
+  text-shadow: 0 2px 10px rgba(15, 23, 42, 0.24);
+}
+
+.initials {
+  font-family: var(--font-display);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: 0.02em;
+}
+
+.compact .initials {
+  font-size: 1.45rem;
+}
+
+.roleIconChip {
+  position: absolute;
+  bottom: -4px;
+  right: -4px;
+  width: 38px;
+  height: 38px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #ffffff;
+  color: var(--char-accent);
+  box-shadow: 0 8px 18px -4px rgba(30, 41, 59, 0.2);
+  border: 2px solid var(--char-accent-soft);
+}
+
+.compact .roleIconChip {
+  width: 30px;
+  height: 30px;
+}
+
+.slotTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.22rem 0.65rem;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.88);
+  color: var(--color-ink-muted);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  border: 1px dashed rgba(30, 41, 59, 0.2);
+  margin-bottom: var(--space-3);
+}
+
+.name {
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  font-weight: 700;
+  color: var(--color-ink);
+  margin-bottom: 0.15rem;
+}
+
+.compact .name {
+  font-size: 1.12rem;
+}
+
+.role {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--char-accent);
+  margin-bottom: var(--space-2);
+}
+
+.tagline {
+  font-size: 0.92rem;
+  color: var(--color-ink-secondary);
+  line-height: 1.5;
+  max-width: 240px;
+}
+
+.greetingBubble {
+  margin-top: var(--space-4);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-md);
+  background: rgba(255, 255, 255, 0.88);
+  border: 1.5px solid var(--char-accent-soft);
+  font-size: 0.9rem;
+  color: var(--color-ink-secondary);
+  line-height: 1.55;
+  box-shadow: var(--shadow-soft);
+}
+
+.personalityBadge {
+  margin-top: var(--space-3);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--color-ink-muted);
+}
